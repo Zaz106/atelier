@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Atelier item manifest",
+  "type": "object",
+  "required": ["id", "kind", "group", "title", "summary", "useWhen", "status", "version"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)*$", "description": "Dotted id, e.g. card.pricing or checkbox" },
+    "kind": { "enum": ["component", "section", "template"] },
+    "group": { "type": "string" },
+    "title": { "type": "string" },
+    "summary": { "type": "string", "description": "One sentence: what it is." },
+    "aliases": { "type": "array", "items": { "type": "string" }, "description": "Other names people search for." },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "useWhen": { "type": "string" },
+    "avoidWhen": { "type": "string" },
+    "variants": { "type": "array", "items": { "type": "string" } },
+    "states": { "type": "array", "items": { "type": "string" } },
+    "slots": { "type": "array", "items": { "type": "string" } },
+    "uses": { "type": "array", "items": { "type": "string" }, "description": "Ids of other items this one is built from." },
+    "icons": { "type": "array", "items": { "type": "string" }, "description": "Lucide icon names used." },
+    "styles": { "type": "array", "items": { "type": "string" } },
+    "a11y": { "type": "string" },
+    "js": { "type": "boolean" },
+    "source": {
+      "type": "object",
+      "properties": { "from": { "enum": ["own", "shadcn", "21st", "figma", "other"] }, "site": { "type": "string" }, "url": { "type": "string" } }
+    },
+    "status": { "enum": ["draft", "review", "approved", "canonical", "deprecated"] },
+    "version": { "type": "string" }
+  }
+}

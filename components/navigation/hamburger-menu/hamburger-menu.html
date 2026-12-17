@@ -1,0 +1,28 @@
+<!-- hamburger-menu — Animated menu button plus the full-screen mobile navigation it opens.
+     Usage: button.hamburger (aria-controls the panel) + div.hamburgerPanel. Show the button below the site's nav breakpoint (1024 by default).
+     Uses html.is-locked from site-kit's global.css to stop the page scrolling while open. -->
+
+<div class="hamburgerDemo" data-component="hamburgerMenu">
+  <header class="hamburgerBar">
+    <a class="hamburgerBrand" href="#">Atelier</a>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="hamburgerPanel" aria-label="Open menu">
+      <span class="hamburgerLines" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </header>
+
+  <div class="hamburgerPanel" id="hamburgerPanel" hidden>
+    <nav class="hamburgerNav" aria-label="Main">
+      <ul class="hamburgerList">
+        <li><a class="hamburgerLink" href="#" aria-current="page">Home</a></li>
+        <li><a class="hamburgerLink" href="#">Components</a></li>
+        <li><a class="hamburgerLink" href="#">Sections</a></li>
+        <li><a class="hamburgerLink" href="#">Templates</a></li>
+        <li><a class="hamburgerLink" href="#">Docs</a></li>
+      </ul>
+    </nav>
+    <div class="hamburgerFooter">
+      <a class="button buttonL hamburgerCta" href="#">Get started</a>
+      <p class="hamburgerMeta">hello@atelier.dev</p>
+    </div>
+  </div>
+</div>

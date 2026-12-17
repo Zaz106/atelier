@@ -1,0 +1,20 @@
+{
+  "id": "checkbox",
+  "kind": "component",
+  "group": "forms",
+  "title": "Checkbox",
+  "summary": "Native checkbox with a soft custom box, optional description and indeterminate state.",
+  "aliases": ["tick box", "check box", "toggle option", "multi select option", "consent"],
+  "tags": ["form", "selection", "boolean"],
+  "useWhen": "Independent on/off options, or several picks from a list. Consent before submit.",
+  "avoidWhen": "Exactly one choice from a set; use radio. Instant settings that apply immediately; use a switch.",
+  "variants": ["default", "description", "group"],
+  "states": ["unchecked", "checked", "indeterminate", "hover", "focus-visible", "disabled"],
+  "icons": ["check", "minus"],
+  "styles": ["soft"],
+  "a11y": "Real input inside the label, so the whole row is clickable and announced. Groups use fieldset and legend.",
+  "js": true,
+  "source": { "from": "own" },
+  "status": "approved",
+  "version": "1.0.0"
+}

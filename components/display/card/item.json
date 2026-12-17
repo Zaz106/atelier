@@ -1,0 +1,22 @@
+{
+  "id": "card",
+  "kind": "component",
+  "group": "display",
+  "title": "Card",
+  "summary": "Bordered surface for one item: base, media (image on top), feature (icon tile) and whole-card link.",
+  "aliases": ["tile", "panel", "box", "feature card", "blog card", "media card", "link card"],
+  "tags": ["layout", "content", "grid"],
+  "useWhen": "Grids of comparable items: features, posts, projects, docs links.",
+  "avoidWhen": "A single block of prose; use a plain section. Pricing tiers; use card.pricing when it exists.",
+  "variants": ["base", "media", "feature", "link"],
+  "states": ["default", "hover", "focus-visible"],
+  "slots": ["eyebrow", "title", "body", "meta", "footer", "image", "icon"],
+  "uses": ["button"],
+  "icons": ["sparkles", "arrow-up-right"],
+  "styles": ["soft"],
+  "a11y": "Heading per card. Link cards stretch one real link so the card is a single tab stop.",
+  "js": false,
+  "source": { "from": "own", "site": "dionysius" },
+  "status": "approved",
+  "version": "1.0.0"
+}

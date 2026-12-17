@@ -1,0 +1,44 @@
+<!-- progress-bar — Determinate and indeterminate progress, with label and value. Sizes s/m, tones.
+     Usage: <div class="progress" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" aria-label="…" style="--value: 40"> -->
+
+<div class="progressStack">
+  <!-- With label and value -->
+  <div class="progressBlock">
+    <div class="progressHead"><span class="progressLabel" id="progressUpload">Uploading assets</span><span class="progressValue">64%</span></div>
+    <div class="progress" role="progressbar" aria-labelledby="progressUpload" aria-valuenow="64" aria-valuemin="0" aria-valuemax="100" style="--value: 64">
+      <span class="progressFill"></span>
+    </div>
+  </div>
+
+  <!-- Small, success (complete) -->
+  <div class="progressBlock">
+    <div class="progressHead"><span class="progressLabel" id="progressSetup">Profile setup</span><span class="progressValue">4 of 4</span></div>
+    <div class="progress progressS progressSuccess" role="progressbar" aria-labelledby="progressSetup" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" style="--value: 100">
+      <span class="progressFill"></span>
+    </div>
+  </div>
+
+  <!-- Warning (quota) -->
+  <div class="progressBlock">
+    <div class="progressHead"><span class="progressLabel" id="progressStorage">Storage</span><span class="progressValue">9.1 of 10 GB</span></div>
+    <div class="progress progressWarning" role="progressbar" aria-labelledby="progressStorage" aria-valuenow="91" aria-valuemin="0" aria-valuemax="100" style="--value: 91">
+      <span class="progressFill"></span>
+    </div>
+  </div>
+
+  <!-- Indeterminate: no aria-valuenow -->
+  <div class="progressBlock">
+    <div class="progressHead"><span class="progressLabel" id="progressSync">Syncing</span></div>
+    <div class="progress progressIndeterminate" role="progressbar" aria-labelledby="progressSync">
+      <span class="progressFill"></span>
+    </div>
+  </div>
+
+  <!-- Steps -->
+  <div class="progressSteps" role="progressbar" aria-label="Checkout step 2 of 4" aria-valuenow="2" aria-valuemin="1" aria-valuemax="4">
+    <span class="progressStep" data-state="done"></span>
+    <span class="progressStep" data-state="current"></span>
+    <span class="progressStep"></span>
+    <span class="progressStep"></span>
+  </div>
+</div>

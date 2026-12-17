@@ -1,0 +1,29 @@
+<!-- tooltip — Short text label for an icon or control, on hover and keyboard focus. Top (default), bottom, left, right.
+     Usage: <span class="tooltip" data-component="tooltip"><button aria-describedby="tipId">…</button><span class="tooltipBubble" role="tooltip" id="tipId">Text</span></span>
+     For icon-only buttons, the button still needs its own aria-label. -->
+
+<div class="tooltipDemo">
+  <span class="tooltip" data-component="tooltip">
+    <button class="button buttonSecondary buttonIcon" type="button" aria-label="Copy link" aria-describedby="tooltipCopy"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13"/><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11"/><path d="m9 15 6-6"/></svg></button>
+    <span class="tooltipBubble" role="tooltip" id="tooltipCopy">Copy link</span>
+  </span>
+
+  <span class="tooltip" data-component="tooltip" data-side="bottom">
+    <button class="button buttonSecondary buttonIcon" type="button" aria-label="Download" aria-describedby="tooltipDownload"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg></button>
+    <span class="tooltipBubble" role="tooltip" id="tooltipDownload">Download as ZIP</span>
+  </span>
+
+  <span class="tooltip" data-component="tooltip" data-side="right">
+    <button class="button buttonGhost buttonIcon" type="button" aria-label="Help" aria-describedby="tooltipHelp"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5"/><path d="M12 17h.01"/></svg></button>
+    <span class="tooltipBubble" role="tooltip" id="tooltipHelp">Shortcuts: press ? anywhere</span>
+  </span>
+
+  <!-- On text -->
+  <p class="tooltipText">Billed as
+    <span class="tooltip" data-component="tooltip">
+      <button class="tooltipTerm" type="button" aria-describedby="tooltipMrr">MRR</button>
+      <span class="tooltipBubble" role="tooltip" id="tooltipMrr">Monthly recurring revenue</span>
+    </span>
+    from next month.
+  </p>
+</div>

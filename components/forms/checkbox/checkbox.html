@@ -1,0 +1,38 @@
+<!-- checkbox — Native checkbox with a custom box. Supports indeterminate and descriptions.
+     Usage: <label class="checkbox"><input class="checkboxInput" type="checkbox"><span class="checkboxBox">…icons…</span><span class="checkboxLabel">Text</span></label>
+     Set data-indeterminate on the input to start it mixed (checkbox.js applies it). -->
+
+<fieldset class="checkboxGroup">
+  <legend class="checkboxLegend">Notifications</legend>
+
+  <!-- Parent, indeterminate -->
+  <label class="checkbox">
+    <input class="checkboxInput" type="checkbox" data-component="checkbox" data-indeterminate>
+    <span class="checkboxBox" aria-hidden="true"><svg class="aIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg class="aIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></span>
+    <span class="checkboxLabel">All notifications</span>
+  </label>
+
+  <!-- Checked, with description -->
+  <label class="checkbox">
+    <input class="checkboxInput" type="checkbox" checked>
+    <span class="checkboxBox" aria-hidden="true"><svg class="aIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg class="aIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></span>
+    <span class="checkboxText">
+      <span class="checkboxLabel">Product updates</span>
+      <span class="checkboxHint">New features and changes, about once a month.</span>
+    </span>
+  </label>
+
+  <!-- Unchecked -->
+  <label class="checkbox">
+    <input class="checkboxInput" type="checkbox">
+    <span class="checkboxBox" aria-hidden="true"><svg class="aIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg class="aIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></span>
+    <span class="checkboxLabel">Weekly digest</span>
+  </label>
+
+  <!-- Disabled -->
+  <label class="checkbox">
+    <input class="checkboxInput" type="checkbox" disabled>
+    <span class="checkboxBox" aria-hidden="true"><svg class="aIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg class="aIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></span>
+    <span class="checkboxLabel">Security alerts (always on)</span>
+  </label>
+</fieldset>

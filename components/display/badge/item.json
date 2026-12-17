@@ -1,0 +1,19 @@
+{
+  "id": "badge",
+  "kind": "component",
+  "group": "display",
+  "title": "Badge",
+  "summary": "Small pill label for status, category or count.",
+  "aliases": ["pill", "tag", "chip", "label", "status label", "lozenge"],
+  "tags": ["status", "label", "meta"],
+  "useWhen": "Marking an item's status or category inline, next to a title or in a table cell.",
+  "avoidWhen": "Removable filters; use a chip with a close button. Long text.",
+  "variants": ["neutral", "accent", "success", "warning", "danger", "outline", "dot"],
+  "states": ["default"],
+  "styles": ["soft"],
+  "a11y": "Text carries the meaning; colour is never the only signal.",
+  "js": false,
+  "source": { "from": "own" },
+  "status": "approved",
+  "version": "1.0.0"
+}

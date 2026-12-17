@@ -1,0 +1,23 @@
+{
+  "id": "template.landing",
+  "kind": "template",
+  "group": "marketing",
+  "title": "Landing page",
+  "summary": "Single marketing page: header, hero, proof, features, pricing, FAQ, CTA, footer.",
+  "aliases": ["home page", "marketing page", "saas landing", "product page"],
+  "tags": ["marketing", "conversion"],
+  "useWhen": "A product or service home page that leads to one action.",
+  "slots": [
+    { "name": "header", "accepts": ["section.header"], "required": true },
+    { "name": "hero", "accepts": ["section.hero"], "required": true },
+    { "name": "proof", "accepts": ["section.logo-cloud", "section.stats"] },
+    { "name": "features", "accepts": ["section.features", "section.feature-split"], "repeat": true },
+    { "name": "testimonials", "accepts": ["section.testimonials"] },
+    { "name": "pricing", "accepts": ["section.pricing"] },
+    { "name": "faq", "accepts": ["section.faq"] },
+    { "name": "cta", "accepts": ["section.cta"] },
+    { "name": "footer", "accepts": ["section.footer"], "required": true }
+  ],
+  "status": "draft",
+  "version": "0.1.0"
+}

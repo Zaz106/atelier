@@ -1,0 +1,21 @@
+{
+  "id": "field",
+  "kind": "component",
+  "group": "forms",
+  "title": "Form field",
+  "summary": "Label, text input, select or textarea, with hint, error and leading icon.",
+  "aliases": ["input", "text field", "text input", "textbox", "textarea", "select", "dropdown field", "form control"],
+  "tags": ["form", "input", "validation"],
+  "useWhen": "Any single-value form input with a visible label.",
+  "avoidWhen": "Search boxes; use search-field. Choosing from 2 to 5 options; use radio.",
+  "variants": ["text", "icon", "select", "textarea", "optional"],
+  "states": ["default", "hover", "focus", "error", "disabled"],
+  "slots": ["label", "control", "hint", "error", "icon"],
+  "icons": ["mail", "circle-alert"],
+  "styles": ["soft"],
+  "a11y": "Label bound by for/id. Hint and error linked with aria-describedby; error sets aria-invalid. 16px input text on phones.",
+  "js": false,
+  "source": { "from": "own", "site": "website-builder" },
+  "status": "approved",
+  "version": "1.0.0"
+}

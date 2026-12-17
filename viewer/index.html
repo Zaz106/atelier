@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atelier</title>
+  <meta name="description" content="Atelier: curated components, sections and templates.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../index/tokens-soft.css">
+  <link rel="stylesheet" href="viewer.css">
+  <script>
+    try { var m = localStorage.getItem("atelier:mode"); if (m) document.documentElement.dataset.mode = m; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="app">
+    <aside class="nav" aria-label="Library">
+      <div class="navHead">
+        <a class="brand" href="#/"><span class="brandMark" aria-hidden="true">A</span>Atelier</a>
+        <button class="iconBtn" id="modeToggle" type="button" aria-label="Switch to dark mode"></button>
+      </div>
+      <form class="search" role="search" onsubmit="return false">
+        <span class="searchIcon" data-icon="search"></span>
+        <input id="q" type="search" placeholder="Search" aria-label="Search the library" autocomplete="off">
+        <kbd aria-hidden="true">/</kbd>
+      </form>
+      <nav id="groups" class="groups"></nav>
+      <p class="navFoot" id="counts"></p>
+    </aside>
+    <main id="main" class="main" tabindex="-1"></main>
+  </div>
+  <script src="viewer.js"></script>
+</body>
+</html>

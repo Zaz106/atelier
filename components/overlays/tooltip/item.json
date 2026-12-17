@@ -1,0 +1,21 @@
+{
+  "id": "tooltip",
+  "kind": "component",
+  "group": "overlays",
+  "title": "Tooltip",
+  "summary": "Short dark label on hover and keyboard focus, placed top, bottom, left or right.",
+  "aliases": ["hint", "hover text", "title text", "info bubble", "label on hover"],
+  "tags": ["overlay", "help", "icon button"],
+  "useWhen": "Naming an icon-only control, or defining a term in one line.",
+  "avoidWhen": "Anything interactive or longer than one line; use popover. Essential info; put it on the page.",
+  "variants": ["top", "bottom", "left", "right", "on text"],
+  "states": ["closed", "open"],
+  "uses": ["button"],
+  "icons": ["link", "download", "circle-help"],
+  "styles": ["soft"],
+  "a11y": "role=tooltip linked by aria-describedby. Opens on focus, dismissible with Escape, stays while hovered.",
+  "js": true,
+  "source": { "from": "own" },
+  "status": "approved",
+  "version": "1.0.0"
+}

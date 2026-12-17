@@ -1,0 +1,32 @@
+<!-- slider — Native range input with a filled track and live value.
+     Usage: <div class="slider" data-component="slider"> label + <input class="sliderInput" type="range"> + <output class="sliderValue">. -->
+
+<div class="sliderStack">
+  <!-- With label and value -->
+  <div class="slider" data-component="slider">
+    <div class="sliderHead">
+      <label class="sliderLabel" for="sliderVolume">Volume</label>
+      <output class="sliderValue" for="sliderVolume">64%</output>
+    </div>
+    <input class="sliderInput" id="sliderVolume" type="range" min="0" max="100" value="64" data-suffix="%">
+  </div>
+
+  <!-- Stepped, with min/max labels -->
+  <div class="slider" data-component="slider">
+    <div class="sliderHead">
+      <label class="sliderLabel" for="sliderSeats">Team seats</label>
+      <output class="sliderValue" for="sliderSeats">5</output>
+    </div>
+    <input class="sliderInput" id="sliderSeats" type="range" min="1" max="20" step="1" value="5">
+    <div class="sliderScale" aria-hidden="true"><span>1</span><span>20</span></div>
+  </div>
+
+  <!-- Disabled -->
+  <div class="slider" data-component="slider">
+    <div class="sliderHead">
+      <label class="sliderLabel" for="sliderLocked">Storage (locked)</label>
+      <output class="sliderValue" for="sliderLocked">30 GB</output>
+    </div>
+    <input class="sliderInput" id="sliderLocked" type="range" min="0" max="100" value="30" data-suffix=" GB" disabled>
+  </div>
+</div>

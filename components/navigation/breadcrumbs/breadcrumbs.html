@@ -1,0 +1,33 @@
+<!-- breadcrumbs — Where this page sits. Chevron or slash separators, optional home icon and collapsed middle.
+     Usage: <nav class="breadcrumbs" aria-label="Breadcrumb"><ol class="breadcrumbsList">… last item aria-current="page" -->
+
+<div class="breadcrumbsDemo">
+  <!-- Default -->
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol class="breadcrumbsList">
+      <li class="breadcrumbsItem"><a class="breadcrumbsLink" href="#">Home</a></li>
+      <li class="breadcrumbsItem"><a class="breadcrumbsLink" href="#">Products</a></li>
+      <li class="breadcrumbsItem"><a class="breadcrumbsLink" href="#">High voltage</a></li>
+      <li class="breadcrumbsItem"><span class="breadcrumbsCurrent" aria-current="page">11kV 4-bolt coupler</span></li>
+    </ol>
+  </nav>
+
+  <!-- Home icon, slash separator -->
+  <nav class="breadcrumbs breadcrumbsSlash" aria-label="Breadcrumb">
+    <ol class="breadcrumbsList">
+      <li class="breadcrumbsItem"><a class="breadcrumbsLink" href="#" aria-label="Home"><svg class="aIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></a></li>
+      <li class="breadcrumbsItem"><a class="breadcrumbsLink" href="#">Docs</a></li>
+      <li class="breadcrumbsItem"><span class="breadcrumbsCurrent" aria-current="page">Components</span></li>
+    </ol>
+  </nav>
+
+  <!-- Collapsed middle (long paths) -->
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol class="breadcrumbsList">
+      <li class="breadcrumbsItem"><a class="breadcrumbsLink" href="#">Home</a></li>
+      <li class="breadcrumbsItem"><a class="breadcrumbsLink breadcrumbsMore" href="#" aria-label="Show 3 more levels"><svg class="aIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg></a></li>
+      <li class="breadcrumbsItem"><a class="breadcrumbsLink" href="#">Invoices</a></li>
+      <li class="breadcrumbsItem"><span class="breadcrumbsCurrent" aria-current="page">INV-2041</span></li>
+    </ol>
+  </nav>
+</div>

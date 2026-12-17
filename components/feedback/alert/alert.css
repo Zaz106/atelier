@@ -1,0 +1,126 @@
+/* alert — tones: alertInfo, alertSuccess, alertWarning, alertDanger. Soft tinted fill, coloured icon, neutral text.
+   Tokens: accent(-soft), success(-soft), warning(-soft), danger(-soft), text, text-muted, radius-m, radius-s, text-s/m, dur, dur-fast, ease, font.ui */
+
+.alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  border-radius: var(--a-radius-m);
+  background: var(--a-accent-soft);
+  color: var(--a-text);
+  font-family: var(--a-font-ui);
+  transition:
+    opacity var(--a-dur) var(--a-ease),
+    transform var(--a-dur) var(--a-ease);
+}
+
+.alertIcon {
+  flex: none;
+  display: flex;
+  margin-top: 0.0625rem;
+  color: var(--a-accent);
+}
+
+.alertContent {
+  flex: 1;
+  display: grid;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.alertTitle {
+  margin: 0;
+  font-size: var(--a-text-m);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.alertBody {
+  margin: 0;
+  font-size: var(--a-text-m);
+  line-height: 1.5;
+  color: var(--a-text-muted);
+}
+
+.alertTitle + .alertBody {
+  font-size: var(--a-text-s);
+}
+
+.alertActions {
+  margin-top: 0.375rem;
+}
+
+.alertLink {
+  font-size: var(--a-text-s);
+  font-weight: 500;
+  color: var(--a-text);
+  text-decoration: underline;
+  text-underline-offset: 0.1875rem;
+}
+
+.alertDismiss {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin: -0.25rem -0.375rem -0.25rem 0;
+  border: 0;
+  border-radius: var(--a-radius-s);
+  background: transparent;
+  color: var(--a-text-muted);
+  cursor: pointer;
+  transition: background-color var(--a-dur-fast) var(--a-ease);
+}
+
+.alertDismiss:hover {
+  background: var(--a-accent-soft);
+  color: var(--a-text);
+}
+
+.alertDismiss:focus-visible {
+  outline: 2px solid var(--a-accent);
+  outline-offset: 1px;
+}
+
+.alertSuccess {
+  background: var(--a-success-soft);
+}
+
+.alertSuccess .alertIcon {
+  color: var(--a-success);
+}
+
+.alertWarning {
+  background: var(--a-warning-soft);
+}
+
+.alertWarning .alertIcon {
+  color: var(--a-warning);
+}
+
+.alertDanger {
+  background: var(--a-danger-soft);
+}
+
+.alertDanger .alertIcon {
+  color: var(--a-danger);
+}
+
+.alert[data-state="closing"] {
+  opacity: 0;
+  transform: translateY(-0.25rem);
+}
+
+.alertStack {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 34rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .alert[data-state="closing"] {
+    transform: none;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "search-field",
+  "kind": "component",
+  "group": "forms",
+  "title": "Search field",
+  "summary": "Search input with icon, clear button and '/' shortcut, plus a header variant that expands from an icon.",
+  "aliases": ["search bar", "search box", "search input", "filter box", "find", "expanding search", "header search"],
+  "tags": ["form", "search", "navigation", "header"],
+  "useWhen": "Site or list search. The expanding variant fits headers with little room.",
+  "avoidWhen": "Searching with results inside a modal; use the command palette when it exists.",
+  "variants": ["default", "large", "shortcut", "expanding"],
+  "states": ["empty", "filled", "hover", "focus", "open", "closed"],
+  "icons": ["search", "x"],
+  "styles": ["soft"],
+  "a11y": "role=search on the form, labelled input. Escape clears then closes. Expand toggle reports aria-expanded.",
+  "js": true,
+  "source": { "from": "own", "site": "konnx" },
+  "status": "approved",
+  "version": "1.0.0"
+}

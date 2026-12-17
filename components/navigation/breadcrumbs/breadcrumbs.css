@@ -1,0 +1,87 @@
+/* breadcrumbs — separators are drawn in CSS so screen readers don't read them. breadcrumbsSlash switches to "/".
+   Tokens: text, text-muted, text-faint, sunken, accent, radius-xs, text-s, dur-fast, ease, font.ui */
+
+.breadcrumbs {
+  font-family: var(--a-font-ui);
+  font-size: var(--a-text-s);
+}
+
+.breadcrumbsList {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.breadcrumbsItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-width: 0;
+}
+
+.breadcrumbsItem + .breadcrumbsItem::before {
+  content: "";
+  width: 0.375rem;
+  height: 0.375rem;
+  margin-right: 0.25rem;
+  border-top: 1.5px solid var(--a-text-faint);
+  border-right: 1.5px solid var(--a-text-faint);
+  transform: rotate(45deg);
+}
+
+.breadcrumbsSlash .breadcrumbsItem + .breadcrumbsItem::before {
+  content: "/";
+  width: auto;
+  height: auto;
+  margin-right: 0;
+  border: 0;
+  color: var(--a-text-faint);
+  transform: none;
+}
+
+.breadcrumbsLink {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.125rem 0.25rem;
+  margin: 0 -0.25rem;
+  border-radius: var(--a-radius-xs);
+  color: var(--a-text-muted);
+  text-decoration: none;
+  transition:
+    color var(--a-dur-fast) var(--a-ease),
+    background-color var(--a-dur-fast) var(--a-ease);
+}
+
+.breadcrumbsLink:hover {
+  color: var(--a-text);
+  background: var(--a-sunken);
+}
+
+.breadcrumbsLink:focus-visible {
+  outline: 2px solid var(--a-accent);
+  outline-offset: 1px;
+}
+
+.breadcrumbsCurrent {
+  overflow: hidden;
+  font-weight: 500;
+  color: var(--a-text);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.breadcrumbsDemo {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (max-width: 480px) {
+  /* Long trails: keep the parent and the current page only */
+  .breadcrumbsItem:not(:nth-last-child(-n + 2)) {
+    display: none;
+  }
+}

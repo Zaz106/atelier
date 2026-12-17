@@ -1,0 +1,43 @@
+/* componentName — one-line description.
+   Brand values (replace these when porting):
+     #263978  primary — title colour
+     #0e1218  text — body colour
+     "Archivo", "Arial Narrow", sans-serif — title
+     "Calibri", "Carlito", "Segoe UI", sans-serif — body
+   Figma: <frame link>   Values: figma/componentName.values.json
+   Type comes from role classes in the HTML (scale.css): don't set font-size here.
+   Gaps and padding use stack steps (SCALE.md §2). Breakpoints: 1600 / 1440 / 1280 / 1024 / 768 / 480 / 360. */
+
+.componentName {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+@media (max-width: 480px) {
+  .componentName {
+    padding: 1.5rem;
+  }
+}
+
+.componentNameTitle {
+  font-family: "Archivo", "Arial Narrow", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #263978;
+}
+
+@media (max-width: 480px) {
+  .componentNameTitle {
+    font-size: 1.25rem;
+  }
+}
+
+.componentNameBody {
+  font-family: "Calibri", "Carlito", "Segoe UI", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #0e1218;
+}

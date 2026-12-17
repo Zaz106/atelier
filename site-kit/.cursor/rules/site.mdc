@@ -1,0 +1,6 @@
+---
+description: House build rules. Always apply before editing this repo.
+alwaysApply: true
+---
+
+Read and follow `AGENTS.md` at the project root before editing. It points to `SITE.md`, `BUILD-RULES.md` and, for any Figma work, `FIGMA-TO-CODE.md`.

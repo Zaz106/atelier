@@ -1,0 +1,21 @@
+{
+  "id": "stat",
+  "kind": "component",
+  "group": "widgets",
+  "title": "Stat widget",
+  "summary": "KPI tile with label, big value, change badge, comparison text and an optional sparkline or goal bar.",
+  "aliases": ["kpi", "metric", "stat card", "stat tile", "number card", "dashboard widget", "analytics card", "sparkline"],
+  "tags": ["widget", "dashboard", "data", "analytics"],
+  "useWhen": "Dashboards and stats bands that show 2 to 6 headline numbers.",
+  "avoidWhen": "Full charts or more than one series; use a chart. Marketing stat bands with huge type; use the stats section when it exists.",
+  "variants": ["up", "down", "sparkline", "goal"],
+  "states": ["default"],
+  "uses": ["progress-bar"],
+  "icons": ["wallet", "activity", "users", "trending-up", "trending-down"],
+  "styles": ["soft"],
+  "a11y": "Change direction is shown by icon and text as well as colour. Sparkline is decorative; give the number in text.",
+  "js": false,
+  "source": { "from": "own" },
+  "status": "approved",
+  "version": "1.0.0"
+}

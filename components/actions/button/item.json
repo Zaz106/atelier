@@ -1,0 +1,20 @@
+{
+  "id": "button",
+  "kind": "component",
+  "group": "actions",
+  "title": "Button",
+  "summary": "The one button: primary, secondary, ghost and danger tones in three sizes, with icon and loading states.",
+  "aliases": ["btn", "cta button", "action", "icon button", "submit"],
+  "tags": ["action", "form", "cta"],
+  "useWhen": "Any action that changes something or submits. One primary button per view.",
+  "avoidWhen": "Navigation to another page with no side effect; use a link.",
+  "variants": ["primary", "secondary", "ghost", "danger", "s", "m", "l", "icon"],
+  "states": ["default", "hover", "focus-visible", "active", "disabled", "loading"],
+  "icons": ["arrow-right", "plus", "settings", "ellipsis"],
+  "styles": ["soft"],
+  "a11y": "Native button with type. Icon-only buttons need aria-label. Loading uses aria-busy.",
+  "js": false,
+  "source": { "from": "own", "site": "website-builder" },
+  "status": "approved",
+  "version": "1.0.0"
+}

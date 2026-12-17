@@ -1,0 +1,174 @@
+/* popover — trigger + floating panel. data-align="end" right-aligns the panel. popoverPanelWide for content.
+   Tokens: surface, sunken, border, text, text-muted, text-faint, accent, danger, danger-soft, radius-s, radius-m, shadow-2, text-xs/s/m, dur-fast, ease, z-dropdown, font.ui */
+
+.popover {
+  position: relative;
+  display: inline-flex;
+}
+
+.popoverPanel {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  left: 0;
+  z-index: var(--a-z-dropdown);
+  min-width: 14rem;
+  padding: 0.375rem;
+  border: 1px solid var(--a-border);
+  border-radius: var(--a-radius-m);
+  background: var(--a-surface);
+  box-shadow: var(--a-shadow-2);
+  font-family: var(--a-font-ui);
+  transform-origin: top left;
+  animation: popoverIn var(--a-dur-fast) var(--a-ease);
+}
+
+.popover[data-align="end"] .popoverPanel {
+  right: 0;
+  left: auto;
+  transform-origin: top right;
+}
+
+.popoverPanel[hidden] {
+  display: none;
+}
+
+.popoverPanelWide {
+  width: 20rem;
+}
+
+.popoverHeader {
+  padding: 0.5rem 0.625rem 0.625rem;
+}
+
+.popoverHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--a-border);
+}
+
+.popoverTitle {
+  margin: 0;
+  font-size: var(--a-text-m);
+  font-weight: 500;
+  color: var(--a-text);
+}
+
+.popoverMeta {
+  margin: 0.125rem 0 0;
+  font-size: var(--a-text-xs);
+  color: var(--a-text-faint);
+}
+
+.popoverAction {
+  font-size: var(--a-text-xs);
+  font-weight: 500;
+  color: var(--a-accent);
+}
+
+.popoverBody {
+  padding: 0.75rem 0.625rem 0.5rem;
+}
+
+.popoverText {
+  margin: 0;
+  font-size: var(--a-text-s);
+  line-height: 1.5;
+  color: var(--a-text-muted);
+}
+
+.popoverText strong {
+  font-weight: 500;
+  color: var(--a-text);
+}
+
+.popoverList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.popoverItem {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  width: 100%;
+  min-height: 2.25rem;
+  padding: 0 0.625rem;
+  border: 0;
+  border-radius: var(--a-radius-s);
+  background: transparent;
+  color: var(--a-text);
+  font-family: inherit;
+  font-size: var(--a-text-m);
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--a-dur-fast) var(--a-ease);
+}
+
+.popoverItem svg {
+  color: var(--a-text-muted);
+}
+
+.popoverItem:hover,
+.popoverItem:focus-visible {
+  outline: none;
+  background: var(--a-sunken);
+}
+
+.popoverItemDanger,
+.popoverItemDanger svg {
+  color: var(--a-danger);
+}
+
+.popoverItemDanger:hover,
+.popoverItemDanger:focus-visible {
+  background: var(--a-danger-soft);
+}
+
+.popoverDivider {
+  height: 1px;
+  margin: 0.375rem -0.375rem;
+  background: var(--a-border);
+}
+
+.popoverTrigger[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+.popoverTrigger svg {
+  transition: transform var(--a-dur-fast) var(--a-ease);
+}
+
+.popoverTrigger.buttonIcon[aria-expanded="true"] svg {
+  transform: none;
+}
+
+.popoverDemo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 16rem;
+}
+
+@keyframes popoverIn {
+  from {
+    opacity: 0;
+    transform: translateY(-0.25rem) scale(0.98);
+  }
+}
+
+@media (max-width: 480px) {
+  .popoverPanelWide {
+    width: 17rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .popoverPanel {
+    animation: none;
+  }
+}

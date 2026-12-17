@@ -1,0 +1,35 @@
+<!-- loader — Spinner, dots and skeleton placeholders for short waits.
+     Usage: spinner/dots inside role="status" with hidden text; skeletons mirror the layout they stand in for (aria-hidden, with aria-busy on the region). -->
+
+<div class="loaderDemo">
+  <!-- Spinner, three sizes -->
+  <div class="loaderRow">
+    <span class="loader loaderS" role="status"><span class="sr-only">Loading</span></span>
+    <span class="loader" role="status"><span class="sr-only">Loading</span></span>
+    <span class="loader loaderL" role="status"><span class="sr-only">Loading</span></span>
+  </div>
+
+  <!-- Dots, with visible text -->
+  <div class="loaderRow" role="status">
+    <span class="loaderDots" aria-hidden="true"><span></span><span></span><span></span></span>
+    <span class="loaderText">Generating preview</span>
+  </div>
+
+  <!-- Skeleton: a card loading -->
+  <div class="loaderSkeletonCard" aria-busy="true" aria-label="Loading article">
+    <span class="loaderSkeleton loaderSkeletonMedia" aria-hidden="true"></span>
+    <span class="loaderSkeleton loaderSkeletonLine" aria-hidden="true" style="width: 40%"></span>
+    <span class="loaderSkeleton loaderSkeletonTitle" aria-hidden="true" style="width: 85%"></span>
+    <span class="loaderSkeleton loaderSkeletonLine" aria-hidden="true"></span>
+    <span class="loaderSkeleton loaderSkeletonLine" aria-hidden="true" style="width: 70%"></span>
+  </div>
+
+  <!-- Skeleton: list row with avatar -->
+  <div class="loaderSkeletonRow" aria-busy="true" aria-label="Loading member">
+    <span class="loaderSkeleton loaderSkeletonAvatar" aria-hidden="true"></span>
+    <span class="loaderSkeletonLines" aria-hidden="true">
+      <span class="loaderSkeleton loaderSkeletonLine" style="width: 50%"></span>
+      <span class="loaderSkeleton loaderSkeletonLine" style="width: 30%"></span>
+    </span>
+  </div>
+</div>

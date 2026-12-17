@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+site-kit/tools/node_modules/
+site-kit/figma/shots/
+site-kit/figma/diff/

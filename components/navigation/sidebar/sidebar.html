@@ -1,0 +1,42 @@
+<!-- sidebar — App navigation column: brand, grouped links with icons, nested group, badge count, user footer, collapse to an icon rail.
+     Usage: <aside class="sidebar" data-component="sidebar">. data-collapsed="true" starts it as a rail. Pair with a main area in a two-column grid. -->
+
+<div class="sidebarDemo">
+  <aside class="sidebar" data-component="sidebar" aria-label="App">
+    <div class="sidebarHeader">
+      <a class="sidebarBrand" href="#"><span class="sidebarMark" aria-hidden="true">A</span><span class="sidebarLabel">Atelier</span></a>
+      <button class="sidebarCollapse" type="button" aria-label="Collapse sidebar" aria-expanded="true"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/></svg></button>
+    </div>
+
+    <nav class="sidebarNav">
+      <p class="sidebarHeading">Workspace</p>
+      <ul class="sidebarList">
+        <li><a class="sidebarItem" href="#" aria-current="page"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg><span class="sidebarLabel">Overview</span></a></li>
+        <li><a class="sidebarItem" href="#"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg><span class="sidebarLabel">Projects</span><span class="sidebarCount">12</span></a></li>
+        <li><a class="sidebarItem" href="#"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11"/></svg><span class="sidebarLabel">Inbox</span><span class="sidebarCount sidebarCountAccent">3</span></a></li>
+        <li>
+          <button class="sidebarItem sidebarGroupToggle" type="button" aria-expanded="true" aria-controls="sidebarLibrary">
+            <svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/></svg><span class="sidebarLabel">Library</span><span class="sidebarChevron"><svg class="aIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <ul class="sidebarSub" id="sidebarLibrary">
+            <li><a class="sidebarSubItem" href="#">Components</a></li>
+            <li><a class="sidebarSubItem" href="#">Sections</a></li>
+            <li><a class="sidebarSubItem" href="#">Templates</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <p class="sidebarHeading">Account</p>
+      <ul class="sidebarList">
+        <li><a class="sidebarItem" href="#"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg><span class="sidebarLabel">Team</span></a></li>
+        <li><a class="sidebarItem" href="#"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle cx="12" cy="12" r="3"/></svg><span class="sidebarLabel">Settings</span></a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebarFooter">
+      <span class="sidebarAvatar" aria-hidden="true">JD</span>
+      <span class="sidebarUser sidebarLabel"><span class="sidebarUserName">Jane Doe</span><span class="sidebarUserMeta">Studio plan</span></span>
+    </div>
+  </aside>
+  <main class="sidebarMain"><p class="sidebarMainText">Page content</p></main>
+</div>

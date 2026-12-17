@@ -1,0 +1,31 @@
+<!-- button — Primary, secondary, ghost and danger actions in three sizes.
+     Usage: <button class="button" type="button">Label</button>; add one tone and one size modifier. -->
+
+<!-- Tones (size m) -->
+<div class="buttonRow">
+  <button class="button" type="button">Save changes</button>
+  <button class="button buttonSecondary" type="button">Cancel</button>
+  <button class="button buttonGhost" type="button">Learn more</button>
+  <button class="button buttonDanger" type="button">Delete</button>
+</div>
+
+<!-- Sizes -->
+<div class="buttonRow">
+  <button class="button buttonS" type="button">Small</button>
+  <button class="button" type="button">Medium</button>
+  <button class="button buttonL" type="button">Large</button>
+</div>
+
+<!-- With icon, icon only -->
+<div class="buttonRow">
+  <button class="button" type="button">Continue <svg class="aIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+  <button class="button buttonSecondary" type="button"><svg class="aIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg> New project</button>
+  <button class="button buttonSecondary buttonIcon" type="button" aria-label="Settings"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle cx="12" cy="12" r="3"/></svg></button>
+  <button class="button buttonGhost buttonIcon" type="button" aria-label="More options"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg></button>
+</div>
+
+<!-- States: disabled, loading (aria-busy keeps the width and shows the spinner) -->
+<div class="buttonRow">
+  <button class="button" type="button" disabled>Disabled</button>
+  <button class="button" type="button" aria-busy="true"><span class="buttonSpinner" aria-hidden="true"></span>Saving</button>
+</div>

@@ -1,0 +1,159 @@
+/* card — variants: base, cardMedia, cardFeature, cardLink.
+   Tokens: surface, border, border-strong, text, text-muted, text-faint, accent, accent-soft, sunken, radius-l, radius-m, shadow-1, shadow-2, text-xs/m/l, dur, dur-fast, ease, font.ui */
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.5rem;
+  border: 1px solid var(--a-border);
+  border-radius: var(--a-radius-l);
+  background: var(--a-surface);
+  box-shadow: var(--a-shadow-1);
+  color: var(--a-text);
+  font-family: var(--a-font-ui);
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 1.25rem;
+  }
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: var(--a-text-l);
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--a-text);
+}
+
+.cardBody {
+  margin: 0;
+  font-size: var(--a-text-m);
+  line-height: 1.6;
+  color: var(--a-text-muted);
+}
+
+.cardEyebrow {
+  font-size: var(--a-text-xs);
+  font-weight: 500;
+  color: var(--a-accent);
+}
+
+.cardMeta {
+  font-size: var(--a-text-xs);
+  color: var(--a-text-faint);
+}
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+.cardMedia {
+  padding: 0;
+  overflow: hidden;
+}
+
+.cardImage {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--a-sunken);
+}
+
+.cardImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--a-dur) var(--a-ease);
+}
+
+.cardMedia:hover .cardImage img {
+  transform: scale(1.03);
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.cardIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 0.5rem;
+  border-radius: var(--a-radius-m);
+  background: var(--a-accent-soft);
+  color: var(--a-accent);
+}
+
+.cardLink {
+  padding-right: 3.5rem;
+  transition:
+    border-color var(--a-dur-fast) var(--a-ease),
+    box-shadow var(--a-dur-fast) var(--a-ease);
+}
+
+.cardLink:hover {
+  border-color: var(--a-border-strong);
+  box-shadow: var(--a-shadow-2);
+}
+
+.cardLinkTarget {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cardLinkTarget::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.cardLinkTarget:focus-visible {
+  outline: none;
+}
+
+.cardLink:focus-within {
+  outline: 2px solid var(--a-accent);
+  outline-offset: 2px;
+}
+
+.cardArrow {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  color: var(--a-text-faint);
+  transition:
+    transform var(--a-dur-fast) var(--a-ease),
+    color var(--a-dur-fast) var(--a-ease);
+}
+
+.cardLink:hover .cardArrow {
+  color: var(--a-accent);
+  transform: translate(2px, -2px);
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cardMedia:hover .cardImage img,
+  .cardLink:hover .cardArrow {
+    transform: none;
+  }
+}

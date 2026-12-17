@@ -1,0 +1,19 @@
+{
+  "id": "progress-bar",
+  "kind": "component",
+  "group": "feedback",
+  "title": "Progress bar",
+  "summary": "Linear progress with label and value: determinate, indeterminate, tones and a stepped variant.",
+  "aliases": ["progress", "progress indicator", "upload progress", "quota bar", "usage meter", "stepper bar", "loading bar"],
+  "tags": ["feedback", "status", "loading"],
+  "useWhen": "Showing how far a task or quota has got, or which step of a flow someone is on.",
+  "avoidWhen": "Unknown waits under 1 second; show nothing. Short unknown waits; use loader.",
+  "variants": ["default", "small", "success", "warning", "danger", "indeterminate", "steps"],
+  "states": ["0%", "partial", "complete", "indeterminate"],
+  "styles": ["soft"],
+  "a11y": "role=progressbar with aria-valuenow/min/max and a label. Indeterminate drops aria-valuenow.",
+  "js": false,
+  "source": { "from": "own" },
+  "status": "approved",
+  "version": "1.0.0"
+}

@@ -1,0 +1,47 @@
+<!-- field — Label, input, hint and error in one block. Also styles textarea and select.
+     Usage: wrap one control in <div class="field">; link hint/error with aria-describedby. -->
+
+<form class="fieldStack" onsubmit="return false">
+  <!-- Default with hint -->
+  <div class="field">
+    <label class="fieldLabel" for="fieldName">Full name</label>
+    <input class="fieldInput" id="fieldName" type="text" autocomplete="name" placeholder="Jane Doe" aria-describedby="fieldNameHint">
+    <p class="fieldHint" id="fieldNameHint">As it appears on your invoice.</p>
+  </div>
+
+  <!-- Leading icon -->
+  <div class="field">
+    <label class="fieldLabel" for="fieldEmail">Email</label>
+    <div class="fieldControl">
+      <span class="fieldIcon"><svg class="aIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></span>
+      <input class="fieldInput" id="fieldEmail" type="email" autocomplete="email" placeholder="you@example.com">
+    </div>
+  </div>
+
+  <!-- Error -->
+  <div class="field">
+    <label class="fieldLabel" for="fieldUrl">Website <span class="fieldOptional">optional</span></label>
+    <input class="fieldInput" id="fieldUrl" type="url" value="example" aria-invalid="true" aria-describedby="fieldUrlError">
+    <p class="fieldError" id="fieldUrlError"><svg class="aIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg> Enter a full address, starting with https://</p>
+  </div>
+
+  <!-- Select and textarea -->
+  <div class="field">
+    <label class="fieldLabel" for="fieldBudget">Budget</label>
+    <select class="fieldInput fieldSelect" id="fieldBudget">
+      <option>Under 5k</option>
+      <option>5k to 20k</option>
+      <option>Over 20k</option>
+    </select>
+  </div>
+  <div class="field">
+    <label class="fieldLabel" for="fieldMessage">Message</label>
+    <textarea class="fieldInput fieldTextarea" id="fieldMessage" rows="4" placeholder="Tell us about the project"></textarea>
+  </div>
+
+  <!-- Disabled -->
+  <div class="field">
+    <label class="fieldLabel" for="fieldPlan">Plan</label>
+    <input class="fieldInput" id="fieldPlan" type="text" value="Studio" disabled>
+  </div>
+</form>

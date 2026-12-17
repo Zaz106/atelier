@@ -1,0 +1,306 @@
+/* sidebar — 16rem column; data-collapsed="true" turns it into a 4rem icon rail (labels stay for screen readers).
+   Tokens: surface, sunken, border, text, text-muted, text-faint, accent, accent-soft, accent-fg, radius-s, radius-full, text-xs/s/m, dur, dur-fast, ease, font.ui */
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  width: 16rem;
+  height: 100%;
+  border-right: 1px solid var(--a-border);
+  background: var(--a-surface);
+  font-family: var(--a-font-ui);
+  transition: width var(--a-dur) var(--a-ease);
+}
+
+.sidebarHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  height: 3.75rem;
+  padding: 0 0.75rem 0 1rem;
+}
+
+.sidebarBrand {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-width: 0;
+  color: var(--a-text);
+  font-size: var(--a-text-m);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.sidebarMark {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: var(--a-radius-s);
+  background: var(--a-text);
+  color: var(--a-surface);
+  font-size: var(--a-text-s);
+}
+
+.sidebarCollapse {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border: 0;
+  border-radius: var(--a-radius-s);
+  background: transparent;
+  color: var(--a-text-muted);
+  cursor: pointer;
+}
+
+.sidebarCollapse:hover {
+  background: var(--a-sunken);
+  color: var(--a-text);
+}
+
+.sidebarNav {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  overflow-y: auto;
+}
+
+.sidebarHeading {
+  margin: 1rem 0 0.375rem;
+  padding: 0 0.625rem;
+  font-size: var(--a-text-xs);
+  font-weight: 500;
+  color: var(--a-text-faint);
+}
+
+.sidebarHeading:first-child {
+  margin-top: 0;
+}
+
+.sidebarList,
+.sidebarSub {
+  display: grid;
+  gap: 0.125rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sidebarItem {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  width: 100%;
+  min-height: 2.25rem;
+  padding: 0 0.625rem;
+  border: 0;
+  border-radius: var(--a-radius-s);
+  background: transparent;
+  color: var(--a-text-muted);
+  font-family: inherit;
+  font-size: var(--a-text-m);
+  text-align: left;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color var(--a-dur-fast) var(--a-ease),
+    color var(--a-dur-fast) var(--a-ease);
+}
+
+.sidebarItem svg {
+  flex: none;
+}
+
+.sidebarItem:hover {
+  background: var(--a-sunken);
+  color: var(--a-text);
+}
+
+.sidebarItem[aria-current="page"] {
+  background: var(--a-accent-soft);
+  color: var(--a-accent);
+  font-weight: 500;
+}
+
+.sidebarItem:focus-visible,
+.sidebarSubItem:focus-visible,
+.sidebarCollapse:focus-visible {
+  outline: 2px solid var(--a-accent);
+  outline-offset: -2px;
+}
+
+.sidebarLabel {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebarCount {
+  padding: 0.0625rem 0.4375rem;
+  border-radius: var(--a-radius-full);
+  background: var(--a-sunken);
+  color: var(--a-text-muted);
+  font-size: var(--a-text-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.sidebarCountAccent {
+  background: var(--a-accent);
+  color: var(--a-accent-fg);
+}
+
+.sidebarChevron {
+  display: flex;
+  transition: transform var(--a-dur-fast) var(--a-ease);
+}
+
+.sidebarGroupToggle[aria-expanded="false"] .sidebarChevron {
+  transform: rotate(-90deg);
+}
+
+.sidebarSub {
+  margin: 0.125rem 0 0.25rem 1.1875rem;
+  padding-left: 0.875rem;
+  border-left: 1px solid var(--a-border);
+}
+
+.sidebarSub[hidden] {
+  display: none;
+}
+
+.sidebarSubItem {
+  display: flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0 0.625rem;
+  border-radius: var(--a-radius-s);
+  color: var(--a-text-muted);
+  font-size: var(--a-text-s);
+  text-decoration: none;
+}
+
+.sidebarSubItem:hover {
+  background: var(--a-sunken);
+  color: var(--a-text);
+}
+
+.sidebarFooter {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid var(--a-border);
+}
+
+.sidebarAvatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--a-radius-full);
+  background: var(--a-sunken);
+  color: var(--a-text-muted);
+  font-size: var(--a-text-xs);
+  font-weight: 500;
+}
+
+.sidebarUser {
+  display: grid;
+}
+
+.sidebarUserName {
+  font-size: var(--a-text-s);
+  font-weight: 500;
+  color: var(--a-text);
+}
+
+.sidebarUserMeta {
+  font-size: var(--a-text-xs);
+  color: var(--a-text-faint);
+}
+
+/* Collapsed rail */
+.sidebar[data-collapsed="true"] {
+  width: 4rem;
+}
+
+.sidebar[data-collapsed="true"] .sidebarHeader {
+  flex-direction: column;
+  justify-content: center;
+  height: auto;
+  padding: 0.75rem 0;
+}
+
+.sidebar[data-collapsed="true"] .sidebarLabel,
+.sidebar[data-collapsed="true"] .sidebarChevron,
+.sidebar[data-collapsed="true"] .sidebarSub {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.sidebar[data-collapsed="true"] .sidebarHeading {
+  height: 1px;
+  margin: 0.75rem 0.5rem;
+  padding: 0;
+  overflow: hidden;
+  background: var(--a-border);
+  color: transparent;
+}
+
+.sidebar[data-collapsed="true"] .sidebarItem {
+  justify-content: center;
+  padding: 0;
+}
+
+.sidebar[data-collapsed="true"] .sidebarCount {
+  display: none;
+}
+
+.sidebar[data-collapsed="true"] .sidebarFooter {
+  justify-content: center;
+  padding: 0.75rem 0;
+}
+
+.sidebarDemo {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  height: 36rem;
+  border: 1px solid var(--a-border);
+  border-radius: var(--a-radius-l);
+  overflow: hidden;
+  background: var(--a-bg);
+}
+
+.sidebarMain {
+  padding: 2rem;
+}
+
+.sidebarMainText {
+  margin: 0;
+  font-family: var(--a-font-ui);
+  font-size: var(--a-text-m);
+  color: var(--a-text-faint);
+}
+
+@media (max-width: 768px) {
+  .sidebarDemo .sidebar {
+    width: 4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sidebar,
+  .sidebarChevron {
+    transition: none;
+  }
+}

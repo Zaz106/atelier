@@ -1,0 +1,1088 @@
+{
+  "styles": [
+    "soft"
+  ],
+  "counts": {
+    "component": 17,
+    "section": 0,
+    "template": 1
+  },
+  "items": [
+    {
+      "id": "alert",
+      "kind": "component",
+      "group": "feedback",
+      "title": "Alert",
+      "summary": "Inline banner for info, success, warning or error, with optional title, action link and dismiss.",
+      "aliases": [
+        "banner",
+        "callout",
+        "notice",
+        "message",
+        "notification",
+        "inline alert",
+        "error message"
+      ],
+      "tags": [
+        "feedback",
+        "status",
+        "message"
+      ],
+      "useWhen": "A message about the current page or task that should stay visible until read or fixed.",
+      "avoidWhen": "Short-lived confirmations after an action; use a toast when it exists. Field errors; use the field's error.",
+      "variants": [
+        "info",
+        "success",
+        "warning",
+        "danger",
+        "title",
+        "action",
+        "dismissible"
+      ],
+      "states": [
+        "default",
+        "closing"
+      ],
+      "icons": [
+        "info",
+        "circle-check",
+        "triangle-alert",
+        "circle-x",
+        "x"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "role=status for polite messages, role=alert only for urgent errors. Icon is decorative; the text states the tone.",
+      "js": true,
+      "source": {
+        "from": "own"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/feedback/alert",
+      "files": [
+        "alert.html",
+        "alert.css",
+        "alert.js"
+      ]
+    },
+    {
+      "id": "badge",
+      "kind": "component",
+      "group": "display",
+      "title": "Badge",
+      "summary": "Small pill label for status, category or count.",
+      "aliases": [
+        "pill",
+        "tag",
+        "chip",
+        "label",
+        "status label",
+        "lozenge"
+      ],
+      "tags": [
+        "status",
+        "label",
+        "meta"
+      ],
+      "useWhen": "Marking an item's status or category inline, next to a title or in a table cell.",
+      "avoidWhen": "Removable filters; use a chip with a close button. Long text.",
+      "variants": [
+        "neutral",
+        "accent",
+        "success",
+        "warning",
+        "danger",
+        "outline",
+        "dot"
+      ],
+      "states": [
+        "default"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "Text carries the meaning; colour is never the only signal.",
+      "js": false,
+      "source": {
+        "from": "own"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/display/badge",
+      "files": [
+        "badge.html",
+        "badge.css"
+      ]
+    },
+    {
+      "id": "breadcrumbs",
+      "kind": "component",
+      "group": "navigation",
+      "title": "Breadcrumbs",
+      "summary": "Trail of parent pages with chevron or slash separators, home icon and a collapsed middle for long paths.",
+      "aliases": [
+        "breadcrumb",
+        "trail",
+        "path",
+        "crumbs",
+        "location"
+      ],
+      "tags": [
+        "navigation",
+        "hierarchy",
+        "header"
+      ],
+      "useWhen": "Pages two or more levels deep in a hierarchy (products, docs, admin).",
+      "avoidWhen": "Flat sites or step-by-step flows; use progress-bar steps.",
+      "variants": [
+        "chevron",
+        "slash",
+        "home icon",
+        "collapsed"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "focus-visible",
+        "current"
+      ],
+      "icons": [
+        "house",
+        "ellipsis"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "nav with aria-label=Breadcrumb, ordered list, aria-current=page on the last item. Separators are CSS only. On phones only the parent and current page show.",
+      "js": false,
+      "source": {
+        "from": "own",
+        "site": "konnx"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/navigation/breadcrumbs",
+      "files": [
+        "breadcrumbs.html",
+        "breadcrumbs.css"
+      ]
+    },
+    {
+      "id": "button",
+      "kind": "component",
+      "group": "actions",
+      "title": "Button",
+      "summary": "The one button: primary, secondary, ghost and danger tones in three sizes, with icon and loading states.",
+      "aliases": [
+        "btn",
+        "cta button",
+        "action",
+        "icon button",
+        "submit"
+      ],
+      "tags": [
+        "action",
+        "form",
+        "cta"
+      ],
+      "useWhen": "Any action that changes something or submits. One primary button per view.",
+      "avoidWhen": "Navigation to another page with no side effect; use a link.",
+      "variants": [
+        "primary",
+        "secondary",
+        "ghost",
+        "danger",
+        "s",
+        "m",
+        "l",
+        "icon"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "focus-visible",
+        "active",
+        "disabled",
+        "loading"
+      ],
+      "icons": [
+        "arrow-right",
+        "plus",
+        "settings",
+        "ellipsis"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "Native button with type. Icon-only buttons need aria-label. Loading uses aria-busy.",
+      "js": false,
+      "source": {
+        "from": "own",
+        "site": "website-builder"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/actions/button",
+      "files": [
+        "button.html",
+        "button.css"
+      ]
+    },
+    {
+      "id": "card",
+      "kind": "component",
+      "group": "display",
+      "title": "Card",
+      "summary": "Bordered surface for one item: base, media (image on top), feature (icon tile) and whole-card link.",
+      "aliases": [
+        "tile",
+        "panel",
+        "box",
+        "feature card",
+        "blog card",
+        "media card",
+        "link card"
+      ],
+      "tags": [
+        "layout",
+        "content",
+        "grid"
+      ],
+      "useWhen": "Grids of comparable items: features, posts, projects, docs links.",
+      "avoidWhen": "A single block of prose; use a plain section. Pricing tiers; use card.pricing when it exists.",
+      "variants": [
+        "base",
+        "media",
+        "feature",
+        "link"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "focus-visible"
+      ],
+      "slots": [
+        "eyebrow",
+        "title",
+        "body",
+        "meta",
+        "footer",
+        "image",
+        "icon"
+      ],
+      "uses": [
+        "button"
+      ],
+      "icons": [
+        "sparkles",
+        "arrow-up-right"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "Heading per card. Link cards stretch one real link so the card is a single tab stop.",
+      "js": false,
+      "source": {
+        "from": "own",
+        "site": "dionysius"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/display/card",
+      "files": [
+        "card.html",
+        "card.css"
+      ]
+    },
+    {
+      "id": "checkbox",
+      "kind": "component",
+      "group": "forms",
+      "title": "Checkbox",
+      "summary": "Native checkbox with a soft custom box, optional description and indeterminate state.",
+      "aliases": [
+        "tick box",
+        "check box",
+        "toggle option",
+        "multi select option",
+        "consent"
+      ],
+      "tags": [
+        "form",
+        "selection",
+        "boolean"
+      ],
+      "useWhen": "Independent on/off options, or several picks from a list. Consent before submit.",
+      "avoidWhen": "Exactly one choice from a set; use radio. Instant settings that apply immediately; use a switch.",
+      "variants": [
+        "default",
+        "description",
+        "group"
+      ],
+      "states": [
+        "unchecked",
+        "checked",
+        "indeterminate",
+        "hover",
+        "focus-visible",
+        "disabled"
+      ],
+      "icons": [
+        "check",
+        "minus"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "Real input inside the label, so the whole row is clickable and announced. Groups use fieldset and legend.",
+      "js": true,
+      "source": {
+        "from": "own"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/forms/checkbox",
+      "files": [
+        "checkbox.html",
+        "checkbox.css",
+        "checkbox.js"
+      ]
+    },
+    {
+      "id": "field",
+      "kind": "component",
+      "group": "forms",
+      "title": "Form field",
+      "summary": "Label, text input, select or textarea, with hint, error and leading icon.",
+      "aliases": [
+        "input",
+        "text field",
+        "text input",
+        "textbox",
+        "textarea",
+        "select",
+        "dropdown field",
+        "form control"
+      ],
+      "tags": [
+        "form",
+        "input",
+        "validation"
+      ],
+      "useWhen": "Any single-value form input with a visible label.",
+      "avoidWhen": "Search boxes; use search-field. Choosing from 2 to 5 options; use radio.",
+      "variants": [
+        "text",
+        "icon",
+        "select",
+        "textarea",
+        "optional"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "focus",
+        "error",
+        "disabled"
+      ],
+      "slots": [
+        "label",
+        "control",
+        "hint",
+        "error",
+        "icon"
+      ],
+      "icons": [
+        "mail",
+        "circle-alert"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "Label bound by for/id. Hint and error linked with aria-describedby; error sets aria-invalid. 16px input text on phones.",
+      "js": false,
+      "source": {
+        "from": "own",
+        "site": "website-builder"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/forms/field",
+      "files": [
+        "field.html",
+        "field.css"
+      ]
+    },
+    {
+      "id": "hamburger-menu",
+      "kind": "component",
+      "group": "navigation",
+      "title": "Hamburger menu",
+      "summary": "Menu button that morphs into a close mark and opens a full-screen mobile navigation sheet.",
+      "aliases": [
+        "mobile menu",
+        "mobile nav",
+        "burger",
+        "menu button",
+        "nav toggle",
+        "off-canvas menu",
+        "full screen menu"
+      ],
+      "tags": [
+        "navigation",
+        "header",
+        "mobile"
+      ],
+      "useWhen": "Site headers below the nav breakpoint (1024 by default) where links no longer fit.",
+      "avoidWhen": "Desktop widths with room for the links; show them. App sidebars; use sidebar.",
+      "variants": [
+        "full screen"
+      ],
+      "states": [
+        "closed",
+        "open",
+        "hover",
+        "focus-visible",
+        "current page"
+      ],
+      "slots": [
+        "brand",
+        "button",
+        "links",
+        "cta",
+        "meta"
+      ],
+      "uses": [
+        "button"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "Button has aria-expanded, aria-controls and a label that says what it will do. Focus stays in the menu while open; Escape closes and returns focus. Page scroll locks.",
+      "js": true,
+      "source": {
+        "from": "own",
+        "site": "konnx"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/navigation/hamburger-menu",
+      "files": [
+        "hamburger-menu.html",
+        "hamburger-menu.css",
+        "hamburger-menu.js"
+      ]
+    },
+    {
+      "id": "loader",
+      "kind": "component",
+      "group": "feedback",
+      "title": "Loader",
+      "summary": "Spinner, three-dot pulse and skeleton placeholders for content that is on its way.",
+      "aliases": [
+        "spinner",
+        "loading",
+        "loading indicator",
+        "skeleton",
+        "placeholder",
+        "shimmer",
+        "busy",
+        "activity indicator"
+      ],
+      "tags": [
+        "feedback",
+        "loading",
+        "status"
+      ],
+      "useWhen": "Waits from about 0.5 to 5 seconds. Skeletons when the layout of the coming content is known.",
+      "avoidWhen": "Measurable progress; use progress-bar. Whole-page loads over 5 seconds; explain what is happening.",
+      "variants": [
+        "spinner",
+        "spinner-s",
+        "spinner-l",
+        "dots",
+        "skeleton-card",
+        "skeleton-row"
+      ],
+      "states": [
+        "loading"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "Spinners sit in role=status with visually hidden text. Skeleton regions use aria-busy and a label; the shapes are aria-hidden.",
+      "js": false,
+      "source": {
+        "from": "own"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/feedback/loader",
+      "files": [
+        "loader.html",
+        "loader.css"
+      ]
+    },
+    {
+      "id": "popover",
+      "kind": "component",
+      "group": "overlays",
+      "title": "Popover",
+      "summary": "Floating panel anchored to a button: account menus, notification panels, quick settings.",
+      "aliases": [
+        "dropdown",
+        "dropdown menu",
+        "flyout",
+        "menu",
+        "account menu",
+        "user menu",
+        "notifications panel",
+        "overflow menu"
+      ],
+      "tags": [
+        "overlay",
+        "menu",
+        "navigation",
+        "header"
+      ],
+      "useWhen": "A few actions or a little content that belong to one trigger and shouldn't take page space.",
+      "avoidWhen": "One-line labels; use tooltip. Tasks with forms or decisions; use a modal or drawer.",
+      "variants": [
+        "menu",
+        "content",
+        "align start",
+        "align end"
+      ],
+      "states": [
+        "closed",
+        "open",
+        "item hover",
+        "item focus"
+      ],
+      "slots": [
+        "trigger",
+        "header",
+        "list",
+        "divider",
+        "body"
+      ],
+      "uses": [
+        "button"
+      ],
+      "icons": [
+        "chevron-down",
+        "user",
+        "settings",
+        "credit-card",
+        "log-out",
+        "bell"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "Disclosure pattern: aria-expanded + aria-controls. Escape and outside click close, focus returns to the trigger, arrow keys move between items.",
+      "js": true,
+      "source": {
+        "from": "own",
+        "site": "website-builder"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/overlays/popover",
+      "files": [
+        "popover.html",
+        "popover.css",
+        "popover.js"
+      ]
+    },
+    {
+      "id": "progress-bar",
+      "kind": "component",
+      "group": "feedback",
+      "title": "Progress bar",
+      "summary": "Linear progress with label and value: determinate, indeterminate, tones and a stepped variant.",
+      "aliases": [
+        "progress",
+        "progress indicator",
+        "upload progress",
+        "quota bar",
+        "usage meter",
+        "stepper bar",
+        "loading bar"
+      ],
+      "tags": [
+        "feedback",
+        "status",
+        "loading"
+      ],
+      "useWhen": "Showing how far a task or quota has got, or which step of a flow someone is on.",
+      "avoidWhen": "Unknown waits under 1 second; show nothing. Short unknown waits; use loader.",
+      "variants": [
+        "default",
+        "small",
+        "success",
+        "warning",
+        "danger",
+        "indeterminate",
+        "steps"
+      ],
+      "states": [
+        "0%",
+        "partial",
+        "complete",
+        "indeterminate"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "role=progressbar with aria-valuenow/min/max and a label. Indeterminate drops aria-valuenow.",
+      "js": false,
+      "source": {
+        "from": "own"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/feedback/progress-bar",
+      "files": [
+        "progress-bar.html",
+        "progress-bar.css"
+      ]
+    },
+    {
+      "id": "radio",
+      "kind": "component",
+      "group": "forms",
+      "title": "Radio group",
+      "summary": "Pick exactly one option, as a plain list or as selectable tiles.",
+      "aliases": [
+        "radio button",
+        "option group",
+        "single select",
+        "choice",
+        "plan picker",
+        "segmented choice"
+      ],
+      "tags": [
+        "form",
+        "selection"
+      ],
+      "useWhen": "2 to 5 mutually exclusive options that should all be visible.",
+      "avoidWhen": "More than 6 options; use a select field. Independent options; use checkbox.",
+      "variants": [
+        "list",
+        "tiles",
+        "with badge",
+        "with description"
+      ],
+      "states": [
+        "unchecked",
+        "checked",
+        "hover",
+        "focus-visible",
+        "disabled"
+      ],
+      "uses": [
+        "badge"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "Native radios share a name, so arrow keys move between them. Grouped by fieldset and legend.",
+      "js": false,
+      "source": {
+        "from": "own"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/forms/radio",
+      "files": [
+        "radio.html",
+        "radio.css"
+      ]
+    },
+    {
+      "id": "search-field",
+      "kind": "component",
+      "group": "forms",
+      "title": "Search field",
+      "summary": "Search input with icon, clear button and '/' shortcut, plus a header variant that expands from an icon.",
+      "aliases": [
+        "search bar",
+        "search box",
+        "search input",
+        "filter box",
+        "find",
+        "expanding search",
+        "header search"
+      ],
+      "tags": [
+        "form",
+        "search",
+        "navigation",
+        "header"
+      ],
+      "useWhen": "Site or list search. The expanding variant fits headers with little room.",
+      "avoidWhen": "Searching with results inside a modal; use the command palette when it exists.",
+      "variants": [
+        "default",
+        "large",
+        "shortcut",
+        "expanding"
+      ],
+      "states": [
+        "empty",
+        "filled",
+        "hover",
+        "focus",
+        "open",
+        "closed"
+      ],
+      "icons": [
+        "search",
+        "x"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "role=search on the form, labelled input. Escape clears then closes. Expand toggle reports aria-expanded.",
+      "js": true,
+      "source": {
+        "from": "own",
+        "site": "konnx"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/forms/search-field",
+      "files": [
+        "search-field.html",
+        "search-field.css",
+        "search-field.js"
+      ]
+    },
+    {
+      "id": "sidebar",
+      "kind": "component",
+      "group": "navigation",
+      "title": "Sidebar",
+      "summary": "App navigation column with grouped icon links, counts, a nested group, user footer and a collapse-to-rail toggle.",
+      "aliases": [
+        "side nav",
+        "side navigation",
+        "app nav",
+        "navigation drawer",
+        "rail",
+        "vertical nav",
+        "dashboard menu"
+      ],
+      "tags": [
+        "navigation",
+        "app",
+        "dashboard",
+        "layout"
+      ],
+      "useWhen": "Apps and dashboards with 5 or more destinations, or docs with a deep table of contents.",
+      "avoidWhen": "Marketing sites; use a header nav and hamburger-menu on phones.",
+      "variants": [
+        "expanded",
+        "rail",
+        "nested group",
+        "counts"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "current",
+        "focus-visible",
+        "group open",
+        "group closed",
+        "collapsed"
+      ],
+      "slots": [
+        "brand",
+        "heading",
+        "item",
+        "count",
+        "sub items",
+        "footer"
+      ],
+      "icons": [
+        "panel-left",
+        "layout-dashboard",
+        "folder",
+        "inbox",
+        "library",
+        "chevron-down",
+        "users",
+        "settings"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "aside with a label, nav inside, aria-current on the active page. Labels stay in the accessibility tree when collapsed; items get a title then.",
+      "js": true,
+      "source": {
+        "from": "own",
+        "site": "website-builder"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/navigation/sidebar",
+      "files": [
+        "sidebar.html",
+        "sidebar.css",
+        "sidebar.js"
+      ]
+    },
+    {
+      "id": "slider",
+      "kind": "component",
+      "group": "forms",
+      "title": "Slider",
+      "summary": "Range input with filled track, live value and optional min/max scale.",
+      "aliases": [
+        "range",
+        "range slider",
+        "volume control",
+        "seek bar",
+        "price range"
+      ],
+      "tags": [
+        "form",
+        "number",
+        "input"
+      ],
+      "useWhen": "Choosing an approximate number in a known range where feedback matters (seats, volume, budget).",
+      "avoidWhen": "Exact values people type (prices to the cent); use a number field. Image carousels; use carousel.",
+      "variants": [
+        "default",
+        "stepped",
+        "scale"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "active",
+        "focus-visible",
+        "disabled"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "Native range: arrow keys, Page Up/Down, Home/End all work. Label bound by for/id; output announces the value.",
+      "js": true,
+      "source": {
+        "from": "own",
+        "site": "website-builder"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/forms/slider",
+      "files": [
+        "slider.html",
+        "slider.css",
+        "slider.js"
+      ]
+    },
+    {
+      "id": "stat",
+      "kind": "component",
+      "group": "widgets",
+      "title": "Stat widget",
+      "summary": "KPI tile with label, big value, change badge, comparison text and an optional sparkline or goal bar.",
+      "aliases": [
+        "kpi",
+        "metric",
+        "stat card",
+        "stat tile",
+        "number card",
+        "dashboard widget",
+        "analytics card",
+        "sparkline"
+      ],
+      "tags": [
+        "widget",
+        "dashboard",
+        "data",
+        "analytics"
+      ],
+      "useWhen": "Dashboards and stats bands that show 2 to 6 headline numbers.",
+      "avoidWhen": "Full charts or more than one series; use a chart. Marketing stat bands with huge type; use the stats section when it exists.",
+      "variants": [
+        "up",
+        "down",
+        "sparkline",
+        "goal"
+      ],
+      "states": [
+        "default"
+      ],
+      "uses": [
+        "progress-bar"
+      ],
+      "icons": [
+        "wallet",
+        "activity",
+        "users",
+        "trending-up",
+        "trending-down"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "Change direction is shown by icon and text as well as colour. Sparkline is decorative; give the number in text.",
+      "js": false,
+      "source": {
+        "from": "own"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/widgets/stat",
+      "files": [
+        "stat.html",
+        "stat.css"
+      ]
+    },
+    {
+      "id": "template.landing",
+      "kind": "template",
+      "group": "marketing",
+      "title": "Landing page",
+      "summary": "Single marketing page: header, hero, proof, features, pricing, FAQ, CTA, footer.",
+      "aliases": [
+        "home page",
+        "marketing page",
+        "saas landing",
+        "product page"
+      ],
+      "tags": [
+        "marketing",
+        "conversion"
+      ],
+      "useWhen": "A product or service home page that leads to one action.",
+      "slots": [
+        {
+          "name": "header",
+          "accepts": [
+            "section.header"
+          ],
+          "required": true
+        },
+        {
+          "name": "hero",
+          "accepts": [
+            "section.hero"
+          ],
+          "required": true
+        },
+        {
+          "name": "proof",
+          "accepts": [
+            "section.logo-cloud",
+            "section.stats"
+          ]
+        },
+        {
+          "name": "features",
+          "accepts": [
+            "section.features",
+            "section.feature-split"
+          ],
+          "repeat": true
+        },
+        {
+          "name": "testimonials",
+          "accepts": [
+            "section.testimonials"
+          ]
+        },
+        {
+          "name": "pricing",
+          "accepts": [
+            "section.pricing"
+          ]
+        },
+        {
+          "name": "faq",
+          "accepts": [
+            "section.faq"
+          ]
+        },
+        {
+          "name": "cta",
+          "accepts": [
+            "section.cta"
+          ]
+        },
+        {
+          "name": "footer",
+          "accepts": [
+            "section.footer"
+          ],
+          "required": true
+        }
+      ],
+      "status": "draft",
+      "version": "0.1.0",
+      "path": "templates/landing",
+      "files": []
+    },
+    {
+      "id": "tooltip",
+      "kind": "component",
+      "group": "overlays",
+      "title": "Tooltip",
+      "summary": "Short dark label on hover and keyboard focus, placed top, bottom, left or right.",
+      "aliases": [
+        "hint",
+        "hover text",
+        "title text",
+        "info bubble",
+        "label on hover"
+      ],
+      "tags": [
+        "overlay",
+        "help",
+        "icon button"
+      ],
+      "useWhen": "Naming an icon-only control, or defining a term in one line.",
+      "avoidWhen": "Anything interactive or longer than one line; use popover. Essential info; put it on the page.",
+      "variants": [
+        "top",
+        "bottom",
+        "left",
+        "right",
+        "on text"
+      ],
+      "states": [
+        "closed",
+        "open"
+      ],
+      "uses": [
+        "button"
+      ],
+      "icons": [
+        "link",
+        "download",
+        "circle-help"
+      ],
+      "styles": [
+        "soft"
+      ],
+      "a11y": "role=tooltip linked by aria-describedby. Opens on focus, dismissible with Escape, stays while hovered.",
+      "js": true,
+      "source": {
+        "from": "own"
+      },
+      "status": "approved",
+      "version": "1.0.0",
+      "path": "components/overlays/tooltip",
+      "files": [
+        "tooltip.html",
+        "tooltip.css",
+        "tooltip.js"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+/* Base for component previews in the viewer: a neutral page in the current mode. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; padding: 2rem; background: var(--a-bg); color: var(--a-text); font-family: var(--a-font-ui); -webkit-font-smoothing: antialiased; }
+img, svg { display: block; max-width: 100%; height: auto; }
+.aIcon { flex: none; }
+a { color: inherit; }
+html.is-locked { overflow: hidden; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+body:has(.hamburgerDemo), body:has(.sidebarDemo) { padding: 0; }
+body:has(.sidebarDemo) .sidebarDemo { border: 0; border-radius: 0; }
+body > * + * { margin-top: 1.5rem; }

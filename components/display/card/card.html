@@ -1,0 +1,40 @@
+<!-- card — Surface that groups one item's content. Base, media, feature and link variants.
+     Usage: <article class="card">…</article>. Use the site's titleText role on the title when the card sits in a page section. -->
+
+<div class="cardGrid">
+  <!-- Base -->
+  <article class="card">
+    <h3 class="cardTitle">Weekly report</h3>
+    <p class="cardBody">A summary of traffic, sign-ups and revenue, sent every Monday at 08:00.</p>
+    <div class="cardFooter">
+      <span class="cardMeta">Updated 2 days ago</span>
+      <button class="button buttonSecondary buttonS" type="button">Open</button>
+    </div>
+  </article>
+
+  <!-- Media: image on top, bleeds to the card edge -->
+  <article class="card cardMedia">
+    <div class="cardImage">
+      <img src="assets/sample/landscape.svg" alt="Placeholder landscape illustration" width="800" height="500" loading="lazy">
+    </div>
+    <div class="cardContent">
+      <span class="cardEyebrow">Case study</span>
+      <h3 class="cardTitle">Rebuilding a studio's site in a week</h3>
+      <p class="cardBody">How one reference image and a curated library replaced a month of design back-and-forth.</p>
+    </div>
+  </article>
+
+  <!-- Feature: icon tile, used in feature grids -->
+  <article class="card cardFeature">
+    <span class="cardIcon"><svg class="aIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg></span>
+    <h3 class="cardTitle">Consistent by default</h3>
+    <p class="cardBody">Every component reads the same tokens, so a new page matches the last one without effort.</p>
+  </article>
+
+  <!-- Link: the whole card is one link (title link stretched over the card) -->
+  <article class="card cardLink">
+    <h3 class="cardTitle"><a href="#" class="cardLinkTarget">Documentation</a></h3>
+    <p class="cardBody">Guides, component rules and the agent recipe.</p>
+    <span class="cardArrow" aria-hidden="true"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+  </article>
+</div>

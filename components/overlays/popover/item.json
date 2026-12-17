@@ -1,0 +1,22 @@
+{
+  "id": "popover",
+  "kind": "component",
+  "group": "overlays",
+  "title": "Popover",
+  "summary": "Floating panel anchored to a button: account menus, notification panels, quick settings.",
+  "aliases": ["dropdown", "dropdown menu", "flyout", "menu", "account menu", "user menu", "notifications panel", "overflow menu"],
+  "tags": ["overlay", "menu", "navigation", "header"],
+  "useWhen": "A few actions or a little content that belong to one trigger and shouldn't take page space.",
+  "avoidWhen": "One-line labels; use tooltip. Tasks with forms or decisions; use a modal or drawer.",
+  "variants": ["menu", "content", "align start", "align end"],
+  "states": ["closed", "open", "item hover", "item focus"],
+  "slots": ["trigger", "header", "list", "divider", "body"],
+  "uses": ["button"],
+  "icons": ["chevron-down", "user", "settings", "credit-card", "log-out", "bell"],
+  "styles": ["soft"],
+  "a11y": "Disclosure pattern: aria-expanded + aria-controls. Escape and outside click close, focus returns to the trigger, arrow keys move between items.",
+  "js": true,
+  "source": { "from": "own", "site": "website-builder" },
+  "status": "approved",
+  "version": "1.0.0"
+}

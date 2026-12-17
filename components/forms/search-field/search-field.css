@@ -1,0 +1,199 @@
+/* searchField — sizes: default, searchFieldL. Expanding variant: wrap in .searchFieldExpand (data-expand).
+   Tokens: surface, sunken, border, border-strong, accent, focus, text, text-muted, text-faint, radius-s, radius-m, radius-full, control-h, control-h-l, text-xs/m/l, dur, dur-fast, ease, font.ui */
+
+.searchField {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: var(--a-control-h);
+  border: 1px solid var(--a-border-strong);
+  border-radius: var(--a-radius-s);
+  background: var(--a-surface);
+  font-family: var(--a-font-ui);
+  transition:
+    border-color var(--a-dur-fast) var(--a-ease),
+    box-shadow var(--a-dur-fast) var(--a-ease);
+}
+
+.searchField:hover {
+  border-color: var(--a-accent);
+}
+
+.searchField:focus-within {
+  border-color: var(--a-accent);
+  box-shadow: 0 0 0 3px var(--a-focus);
+}
+
+.searchFieldIcon {
+  display: flex;
+  padding-left: 0.75rem;
+  color: var(--a-text-faint);
+  pointer-events: none;
+}
+
+.searchFieldInput {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  min-height: inherit;
+  padding: 0 0.625rem;
+  border: 0;
+  background: transparent;
+  color: var(--a-text);
+  font-family: inherit;
+  font-size: var(--a-text-m);
+}
+
+.searchFieldInput:focus {
+  outline: none;
+}
+
+.searchFieldInput::placeholder {
+  color: var(--a-text-faint);
+}
+
+.searchFieldInput::-webkit-search-decoration,
+.searchFieldInput::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.searchFieldClear {
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-right: 0.5rem;
+  border: 0;
+  border-radius: var(--a-radius-full);
+  background: var(--a-sunken);
+  color: var(--a-text-muted);
+  cursor: pointer;
+}
+
+.searchFieldClear[hidden] {
+  display: none;
+}
+
+.searchFieldClear:hover {
+  color: var(--a-text);
+}
+
+.searchFieldClear:focus-visible {
+  outline: 2px solid var(--a-accent);
+  outline-offset: 1px;
+}
+
+.searchFieldKbd {
+  margin-right: 0.5rem;
+  padding: 0.125rem 0.4375rem;
+  border: 1px solid var(--a-border);
+  border-radius: var(--a-radius-xs);
+  background: var(--a-sunken);
+  color: var(--a-text-faint);
+  font-family: inherit;
+  font-size: var(--a-text-xs);
+  line-height: 1.4;
+}
+
+.searchField:focus-within .searchFieldKbd {
+  display: none;
+}
+
+.searchFieldL {
+  min-height: var(--a-control-h-l);
+  border-radius: var(--a-radius-m);
+}
+
+.searchFieldL .searchFieldIcon {
+  padding-left: 1rem;
+}
+
+.searchFieldL .searchFieldInput {
+  font-size: var(--a-text-l);
+}
+
+/* Expanding: collapsed to a round icon button, opens to 18rem */
+.searchFieldExpand .searchField {
+  width: var(--a-control-h);
+  overflow: hidden;
+  border-color: transparent;
+  border-radius: var(--a-radius-full);
+  background: transparent;
+  transition:
+    width var(--a-dur) var(--a-ease),
+    border-color var(--a-dur-fast) var(--a-ease),
+    background-color var(--a-dur-fast) var(--a-ease),
+    box-shadow var(--a-dur-fast) var(--a-ease);
+}
+
+.searchFieldExpand .searchField:hover {
+  background: var(--a-sunken);
+}
+
+.searchFieldToggle {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: calc(var(--a-control-h) - 2px);
+  height: calc(var(--a-control-h) - 2px);
+  border: 0;
+  border-radius: var(--a-radius-full);
+  background: transparent;
+  color: var(--a-text);
+  cursor: pointer;
+}
+
+.searchFieldToggle:focus-visible {
+  outline: 2px solid var(--a-accent);
+  outline-offset: 2px;
+}
+
+.searchFieldExpand .searchFieldInput {
+  opacity: 0;
+  padding-left: 0;
+  transition: opacity var(--a-dur-fast) var(--a-ease);
+}
+
+.searchFieldExpand[data-state="open"] .searchField {
+  width: 18rem;
+  border-color: var(--a-border-strong);
+  background: var(--a-surface);
+}
+
+.searchFieldExpand[data-state="open"] .searchFieldInput {
+  opacity: 1;
+}
+
+.searchFieldStack {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 28rem;
+}
+
+@media (max-width: 768px) {
+  .searchField {
+    min-height: 2.75rem;
+  }
+
+  .searchFieldInput {
+    font-size: var(--a-text-l);
+  }
+
+  .searchFieldKbd {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .searchFieldExpand[data-state="open"] .searchField {
+    width: 14rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .searchFieldExpand .searchField {
+    transition: none;
+  }
+}

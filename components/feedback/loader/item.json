@@ -1,0 +1,19 @@
+{
+  "id": "loader",
+  "kind": "component",
+  "group": "feedback",
+  "title": "Loader",
+  "summary": "Spinner, three-dot pulse and skeleton placeholders for content that is on its way.",
+  "aliases": ["spinner", "loading", "loading indicator", "skeleton", "placeholder", "shimmer", "busy", "activity indicator"],
+  "tags": ["feedback", "loading", "status"],
+  "useWhen": "Waits from about 0.5 to 5 seconds. Skeletons when the layout of the coming content is known.",
+  "avoidWhen": "Measurable progress; use progress-bar. Whole-page loads over 5 seconds; explain what is happening.",
+  "variants": ["spinner", "spinner-s", "spinner-l", "dots", "skeleton-card", "skeleton-row"],
+  "states": ["loading"],
+  "styles": ["soft"],
+  "a11y": "Spinners sit in role=status with visually hidden text. Skeleton regions use aria-busy and a label; the shapes are aria-hidden.",
+  "js": false,
+  "source": { "from": "own" },
+  "status": "approved",
+  "version": "1.0.0"
+}

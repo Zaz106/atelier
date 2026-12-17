@@ -1,0 +1,41 @@
+<!-- alert — Inline message about the page or a task: info, success, warning, danger. Optional title, action and dismiss.
+     Usage: <div class="alert alertInfo" role="status">…</div>. Use role="alert" only for urgent errors. -->
+
+<div class="alertStack">
+  <!-- Info, title + body -->
+  <div class="alert alertInfo" role="status">
+    <span class="alertIcon"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span>
+    <div class="alertContent">
+      <p class="alertTitle">New version available</p>
+      <p class="alertBody">Atelier 1.2 adds the sidebar and popover components.</p>
+    </div>
+  </div>
+
+  <!-- Success, dismissible -->
+  <div class="alert alertSuccess" role="status" data-component="alert">
+    <span class="alertIcon"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg></span>
+    <div class="alertContent">
+      <p class="alertBody">Your changes were saved.</p>
+    </div>
+    <button class="alertDismiss" type="button" aria-label="Dismiss"><svg class="aIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  </div>
+
+  <!-- Warning, with action -->
+  <div class="alert alertWarning" role="status">
+    <span class="alertIcon"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>
+    <div class="alertContent">
+      <p class="alertTitle">Your trial ends in 3 days</p>
+      <p class="alertBody">Add a payment method to keep your sites online.</p>
+      <div class="alertActions"><a class="alertLink" href="#">Add payment method</a></div>
+    </div>
+  </div>
+
+  <!-- Danger -->
+  <div class="alert alertDanger" role="alert">
+    <span class="alertIcon"><svg class="aIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></span>
+    <div class="alertContent">
+      <p class="alertTitle">Export failed</p>
+      <p class="alertBody">Two images are missing. Re-upload them and try again.</p>
+    </div>
+  </div>
+</div>

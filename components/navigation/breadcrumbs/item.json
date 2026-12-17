@@ -1,0 +1,20 @@
+{
+  "id": "breadcrumbs",
+  "kind": "component",
+  "group": "navigation",
+  "title": "Breadcrumbs",
+  "summary": "Trail of parent pages with chevron or slash separators, home icon and a collapsed middle for long paths.",
+  "aliases": ["breadcrumb", "trail", "path", "crumbs", "location"],
+  "tags": ["navigation", "hierarchy", "header"],
+  "useWhen": "Pages two or more levels deep in a hierarchy (products, docs, admin).",
+  "avoidWhen": "Flat sites or step-by-step flows; use progress-bar steps.",
+  "variants": ["chevron", "slash", "home icon", "collapsed"],
+  "states": ["default", "hover", "focus-visible", "current"],
+  "icons": ["house", "ellipsis"],
+  "styles": ["soft"],
+  "a11y": "nav with aria-label=Breadcrumb, ordered list, aria-current=page on the last item. Separators are CSS only. On phones only the parent and current page show.",
+  "js": false,
+  "source": { "from": "own", "site": "konnx" },
+  "status": "approved",
+  "version": "1.0.0"
+}

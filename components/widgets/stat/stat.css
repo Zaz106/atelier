@@ -1,0 +1,110 @@
+/* stat — KPI tile. statDeltaUp / statDeltaDown colour the change; statSpark is an optional trend line.
+   "Up" is good by default; swap the classes when a rise is bad (costs, bounce rate).
+   Tokens: surface, border, sunken, text, text-muted, text-faint, accent, accent-soft, success, success-soft, danger, danger-soft, radius-l, radius-s, radius-full, shadow-1, text-xs/s, font.ui */
+
+.stat {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  border: 1px solid var(--a-border);
+  border-radius: var(--a-radius-l);
+  background: var(--a-surface);
+  box-shadow: var(--a-shadow-1);
+  font-family: var(--a-font-ui);
+}
+
+.statHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.statLabel {
+  margin: 0;
+  font-size: var(--a-text-s);
+  font-weight: 500;
+  color: var(--a-text-muted);
+}
+
+.statIcon {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--a-radius-s);
+  background: var(--a-sunken);
+  color: var(--a-text-muted);
+}
+
+.statValue {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--a-text);
+}
+
+.statFoot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.statDelta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.125rem 0.4375rem;
+  border-radius: var(--a-radius-full);
+  font-size: var(--a-text-xs);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.statDeltaUp {
+  background: var(--a-success-soft);
+  color: var(--a-success);
+}
+
+.statDeltaDown {
+  background: var(--a-danger-soft);
+  color: var(--a-danger);
+}
+
+.statCompare {
+  font-size: var(--a-text-xs);
+  color: var(--a-text-faint);
+}
+
+.statSpark {
+  width: 100%;
+  height: 2rem;
+  overflow: visible;
+}
+
+.statSparkLine {
+  fill: none;
+  stroke: var(--a-accent);
+  stroke-width: 1.75;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.statSparkArea {
+  fill: var(--a-accent-soft);
+}
+
+.statGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 480px) {
+  .statValue {
+    font-size: 1.5rem;
+  }
+}

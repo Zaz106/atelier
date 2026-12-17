@@ -1,0 +1,45 @@
+<!-- radio — One choice from a set. Plain list and card ("tile") layouts.
+     Usage: <fieldset class="radioGroup"> with <label class="radio"><input class="radioInput" type="radio" name="…"><span class="radioDot"></span>…</label> -->
+
+<div class="radioDemo">
+<!-- List -->
+<fieldset class="radioGroup">
+  <legend class="radioLegend">Billing</legend>
+  <label class="radio">
+    <input class="radioInput" type="radio" name="radioBilling" value="monthly" checked>
+    <span class="radioDot" aria-hidden="true"></span>
+    <span class="radioLabel">Monthly</span>
+  </label>
+  <label class="radio">
+    <input class="radioInput" type="radio" name="radioBilling" value="yearly">
+    <span class="radioDot" aria-hidden="true"></span>
+    <span class="radioLabel">Yearly <span class="badge badgeSuccess">Save 20%</span></span>
+  </label>
+  <label class="radio">
+    <input class="radioInput" type="radio" name="radioBilling" value="custom" disabled>
+    <span class="radioDot" aria-hidden="true"></span>
+    <span class="radioLabel">Custom contract</span>
+  </label>
+</fieldset>
+
+<!-- Tiles -->
+<fieldset class="radioGroup radioTiles">
+  <legend class="radioLegend">Plan</legend>
+  <label class="radio radioTile">
+    <input class="radioInput" type="radio" name="radioPlan" value="starter">
+    <span class="radioDot" aria-hidden="true"></span>
+    <span class="radioText">
+      <span class="radioLabel">Starter</span>
+      <span class="radioHint">1 site, community support</span>
+    </span>
+  </label>
+  <label class="radio radioTile">
+    <input class="radioInput" type="radio" name="radioPlan" value="studio" checked>
+    <span class="radioDot" aria-hidden="true"></span>
+    <span class="radioText">
+      <span class="radioLabel">Studio</span>
+      <span class="radioHint">10 sites, priority support</span>
+    </span>
+  </label>
+</fieldset>
+</div>

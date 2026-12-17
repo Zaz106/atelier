@@ -1,0 +1,21 @@
+{
+  "id": "hamburger-menu",
+  "kind": "component",
+  "group": "navigation",
+  "title": "Hamburger menu",
+  "summary": "Menu button that morphs into a close mark and opens a full-screen mobile navigation sheet.",
+  "aliases": ["mobile menu", "mobile nav", "burger", "menu button", "nav toggle", "off-canvas menu", "full screen menu"],
+  "tags": ["navigation", "header", "mobile"],
+  "useWhen": "Site headers below the nav breakpoint (1024 by default) where links no longer fit.",
+  "avoidWhen": "Desktop widths with room for the links; show them. App sidebars; use sidebar.",
+  "variants": ["full screen"],
+  "states": ["closed", "open", "hover", "focus-visible", "current page"],
+  "slots": ["brand", "button", "links", "cta", "meta"],
+  "uses": ["button"],
+  "styles": ["soft"],
+  "a11y": "Button has aria-expanded, aria-controls and a label that says what it will do. Focus stays in the menu while open; Escape closes and returns focus. Page scroll locks.",
+  "js": true,
+  "source": { "from": "own", "site": "konnx" },
+  "status": "approved",
+  "version": "1.0.0"
+}

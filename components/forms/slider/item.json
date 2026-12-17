@@ -1,0 +1,19 @@
+{
+  "id": "slider",
+  "kind": "component",
+  "group": "forms",
+  "title": "Slider",
+  "summary": "Range input with filled track, live value and optional min/max scale.",
+  "aliases": ["range", "range slider", "volume control", "seek bar", "price range"],
+  "tags": ["form", "number", "input"],
+  "useWhen": "Choosing an approximate number in a known range where feedback matters (seats, volume, budget).",
+  "avoidWhen": "Exact values people type (prices to the cent); use a number field. Image carousels; use carousel.",
+  "variants": ["default", "stepped", "scale"],
+  "states": ["default", "hover", "active", "focus-visible", "disabled"],
+  "styles": ["soft"],
+  "a11y": "Native range: arrow keys, Page Up/Down, Home/End all work. Label bound by for/id; output announces the value.",
+  "js": true,
+  "source": { "from": "own", "site": "website-builder" },
+  "status": "approved",
+  "version": "1.0.0"
+}

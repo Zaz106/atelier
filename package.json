@@ -1,0 +1,15 @@
+{
+  "name": "atelier",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Curated design system for agent-built sites: tokens, styles, components, sections and templates.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "bin": { "atelier": "cli/atelier.mjs", "atelier-mcp": "mcp/server.mjs" },
+  "scripts": {
+    "dev": "node cli/atelier.mjs serve",
+    "index": "node cli/atelier.mjs index",
+    "audit": "node cli/atelier.mjs audit",
+    "check": "node cli/atelier.mjs index && node cli/atelier.mjs audit"
+  }
+}

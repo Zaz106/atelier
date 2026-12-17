@@ -1,0 +1,21 @@
+{
+  "id": "sidebar",
+  "kind": "component",
+  "group": "navigation",
+  "title": "Sidebar",
+  "summary": "App navigation column with grouped icon links, counts, a nested group, user footer and a collapse-to-rail toggle.",
+  "aliases": ["side nav", "side navigation", "app nav", "navigation drawer", "rail", "vertical nav", "dashboard menu"],
+  "tags": ["navigation", "app", "dashboard", "layout"],
+  "useWhen": "Apps and dashboards with 5 or more destinations, or docs with a deep table of contents.",
+  "avoidWhen": "Marketing sites; use a header nav and hamburger-menu on phones.",
+  "variants": ["expanded", "rail", "nested group", "counts"],
+  "states": ["default", "hover", "current", "focus-visible", "group open", "group closed", "collapsed"],
+  "slots": ["brand", "heading", "item", "count", "sub items", "footer"],
+  "icons": ["panel-left", "layout-dashboard", "folder", "inbox", "library", "chevron-down", "users", "settings"],
+  "styles": ["soft"],
+  "a11y": "aside with a label, nav inside, aria-current on the active page. Labels stay in the accessibility tree when collapsed; items get a title then.",
+  "js": true,
+  "source": { "from": "own", "site": "website-builder" },
+  "status": "approved",
+  "version": "1.0.0"
+}

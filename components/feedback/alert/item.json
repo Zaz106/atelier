@@ -1,0 +1,20 @@
+{
+  "id": "alert",
+  "kind": "component",
+  "group": "feedback",
+  "title": "Alert",
+  "summary": "Inline banner for info, success, warning or error, with optional title, action link and dismiss.",
+  "aliases": ["banner", "callout", "notice", "message", "notification", "inline alert", "error message"],
+  "tags": ["feedback", "status", "message"],
+  "useWhen": "A message about the current page or task that should stay visible until read or fixed.",
+  "avoidWhen": "Short-lived confirmations after an action; use a toast when it exists. Field errors; use the field's error.",
+  "variants": ["info", "success", "warning", "danger", "title", "action", "dismissible"],
+  "states": ["default", "closing"],
+  "icons": ["info", "circle-check", "triangle-alert", "circle-x", "x"],
+  "styles": ["soft"],
+  "a11y": "role=status for polite messages, role=alert only for urgent errors. Icon is decorative; the text states the tone.",
+  "js": true,
+  "source": { "from": "own" },
+  "status": "approved",
+  "version": "1.0.0"
+}

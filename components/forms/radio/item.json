@@ -1,0 +1,20 @@
+{
+  "id": "radio",
+  "kind": "component",
+  "group": "forms",
+  "title": "Radio group",
+  "summary": "Pick exactly one option, as a plain list or as selectable tiles.",
+  "aliases": ["radio button", "option group", "single select", "choice", "plan picker", "segmented choice"],
+  "tags": ["form", "selection"],
+  "useWhen": "2 to 5 mutually exclusive options that should all be visible.",
+  "avoidWhen": "More than 6 options; use a select field. Independent options; use checkbox.",
+  "variants": ["list", "tiles", "with badge", "with description"],
+  "states": ["unchecked", "checked", "hover", "focus-visible", "disabled"],
+  "uses": ["badge"],
+  "styles": ["soft"],
+  "a11y": "Native radios share a name, so arrow keys move between them. Grouped by fieldset and legend.",
+  "js": false,
+  "source": { "from": "own" },
+  "status": "approved",
+  "version": "1.0.0"
+}

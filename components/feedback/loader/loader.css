@@ -1,0 +1,157 @@
+/* loader — loader (spinner, sizes loaderS/loaderL), loaderDots, loaderSkeleton* shapes.
+   Tokens: accent, sunken, border, surface, text-muted, radius-xs, radius-s, radius-l, radius-full, text-m, font.ui */
+
+.loader {
+  display: inline-block;
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid var(--a-sunken);
+  border-top-color: var(--a-accent);
+  border-radius: 50%;
+  animation: loaderSpin 0.8s linear infinite;
+}
+
+.loaderS {
+  width: 1rem;
+  height: 1rem;
+}
+
+.loaderL {
+  width: 2rem;
+  height: 2rem;
+  border-width: 3px;
+}
+
+.loaderDots {
+  display: inline-flex;
+  gap: 0.25rem;
+}
+
+.loaderDots span {
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 50%;
+  background: var(--a-accent);
+  animation: loaderPulse 1.2s ease-in-out infinite;
+}
+
+.loaderDots span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.loaderDots span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.loaderText {
+  font-family: var(--a-font-ui);
+  font-size: var(--a-text-m);
+  color: var(--a-text-muted);
+}
+
+.loaderSkeleton {
+  display: block;
+  border-radius: var(--a-radius-xs);
+  background: linear-gradient(90deg, var(--a-sunken) 30%, var(--a-border) 50%, var(--a-sunken) 70%);
+  background-size: 300% 100%;
+  animation: loaderShimmer 1.6s ease-in-out infinite;
+}
+
+.loaderSkeletonLine {
+  height: 0.75rem;
+}
+
+.loaderSkeletonTitle {
+  height: 1.125rem;
+  margin-bottom: 0.25rem;
+}
+
+.loaderSkeletonMedia {
+  aspect-ratio: 16 / 9;
+  margin-bottom: 0.5rem;
+  border-radius: var(--a-radius-s);
+}
+
+.loaderSkeletonAvatar {
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--a-radius-full);
+}
+
+.loaderSkeletonCard {
+  display: grid;
+  gap: 0.625rem;
+  max-width: 20rem;
+  padding: 1rem;
+  border: 1px solid var(--a-border);
+  border-radius: var(--a-radius-l);
+  background: var(--a-surface);
+}
+
+.loaderSkeletonRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 20rem;
+}
+
+.loaderSkeletonLines {
+  flex: 1;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.loaderRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.loaderDemo {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@keyframes loaderSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loaderPulse {
+  0%,
+  80%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes loaderShimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader {
+    animation-duration: 1.6s;
+  }
+
+  .loaderDots span,
+  .loaderSkeleton {
+    animation: none;
+  }
+
+  .loaderDots span {
+    opacity: 0.6;
+  }
+}

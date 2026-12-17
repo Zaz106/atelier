@@ -1,0 +1,135 @@
+/* radio — native input (visually hidden) + radioDot. Layouts: list (default), radioTiles + radioTile.
+   Tokens: surface, border, border-strong, accent, accent-soft, focus, text, text-muted, radius-m, text-s/m, dur-fast, ease, font.ui */
+
+.radioGroup {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: var(--a-font-ui);
+}
+
+.radioLegend {
+  margin-bottom: 0.25rem;
+  padding: 0;
+  font-size: var(--a-text-s);
+  font-weight: 500;
+  color: var(--a-text);
+}
+
+.radio {
+  position: relative;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+  cursor: pointer;
+}
+
+.radioInput {
+  position: absolute;
+  width: 1.125rem;
+  height: 1.125rem;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+
+.radioDot {
+  flex: none;
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-top: 0.0625rem;
+  border: 1px solid var(--a-border-strong);
+  border-radius: 50%;
+  background: var(--a-surface);
+  transition:
+    border-color var(--a-dur-fast) var(--a-ease),
+    box-shadow var(--a-dur-fast) var(--a-ease);
+}
+
+.radio:hover .radioDot {
+  border-color: var(--a-accent);
+}
+
+.radioInput:checked + .radioDot {
+  border-color: var(--a-accent);
+  box-shadow: inset 0 0 0 0.25rem var(--a-accent);
+}
+
+.radioInput:focus-visible + .radioDot {
+  box-shadow: 0 0 0 3px var(--a-focus);
+}
+
+.radioInput:checked:focus-visible + .radioDot {
+  box-shadow: inset 0 0 0 0.25rem var(--a-accent), 0 0 0 3px var(--a-focus);
+}
+
+.radioInput:disabled ~ * {
+  opacity: 0.5;
+}
+
+.radio:has(.radioInput:disabled) {
+  cursor: not-allowed;
+}
+
+.radioText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.radioLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: var(--a-text-m);
+  line-height: 1.4;
+  color: var(--a-text);
+}
+
+.radioHint {
+  font-size: var(--a-text-s);
+  line-height: 1.4;
+  color: var(--a-text-muted);
+}
+
+.radioTiles {
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+}
+
+.radioTiles .radioLegend {
+  grid-column: 1 / -1;
+}
+
+.radioTile {
+  display: flex;
+  padding: 1rem;
+  border: 1px solid var(--a-border);
+  border-radius: var(--a-radius-m);
+  background: var(--a-surface);
+  transition:
+    border-color var(--a-dur-fast) var(--a-ease),
+    background-color var(--a-dur-fast) var(--a-ease);
+}
+
+.radioTile:hover {
+  border-color: var(--a-border-strong);
+}
+
+.radioTile:has(.radioInput:checked) {
+  border-color: var(--a-accent);
+  background: var(--a-accent-soft);
+}
+
+.radioDemo {
+  display: grid;
+  gap: 2rem;
+  max-width: 34rem;
+}
+
+@media (max-width: 768px) {
+  .radio:not(.radioTile) {
+    padding: 0.375rem 0;
+  }
+}

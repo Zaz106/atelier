@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Title | Site Name</title>
+    <meta name="description" content="One sentence, under 160 characters." />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Site Name" />
+    <meta name="theme-color" content="#263978" />
+    <link rel="canonical" href="https://www.example.com/pages/page-name/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Site Name" />
+    <meta property="og:title" content="Page Title | Site Name" />
+    <meta property="og:description" content="One sentence, under 160 characters." />
+    <meta property="og:url" content="https://www.example.com/pages/page-name/" />
+    <meta property="og:image" content="https://www.example.com/assets/images/photos/og-image.webp" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Page Title | Site Name" />
+    <meta name="twitter:description" content="One sentence, under 160 characters." />
+    <meta name="twitter:image" content="https://www.example.com/assets/images/photos/og-image.webp" />
+
+    <link rel="icon" href="/assets/images/brand/logo.svg" type="image/svg+xml" />
+
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'"
+    />
+
+    <!-- Fonts (from SITE.md) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap" />
+
+    <link rel="stylesheet" href="/assets/css/global.css" />
+    <!-- Type, spacing and button scale, generated from scale.json by tools/scale.mjs -->
+    <link rel="stylesheet" href="/assets/css/scale.css" />
+    <!-- Shared components used on this page that aren't loaded via data-include -->
+    <link rel="stylesheet" href="/components/ui/pill-btn/pill-btn.css" />
+    <!-- Page CSS -->
+    <link rel="stylesheet" href="./page-name.css" />
+  </head>
+  <body>
+    <a class="skipLink" href="#main">Skip to content</a>
+    <!-- Icon sprite: one arrow for every button and text link (it never moves) -->
+    <svg class="sr-only" width="0" height="0" aria-hidden="true">
+      <symbol id="arrowUpRight" viewBox="0 0 12 12"><path d="M2 10 10 2M4 2h6v6" fill="none" stroke="currentColor" stroke-width="1.5" /></symbol>
+    </svg>
+    <div data-include="/components/layout/header/header.html"></div>
+
+    <main id="main">
+      <!-- First section: sectionFirst adds the header height on top -->
+      <section class="section sectionFirst heroSection">
+        <div class="container">
+          <h1 class="displayTitle heroTitle">Page heading, the same display size as every&nbsp;section&nbsp;heading</h1>
+          <p class="leadText mutedText heroLead">Lead paragraph.</p>
+          <a class="pillBtn pillBtnLarge heroCta" href="#">Get in touch<svg class="pillBtnArrow" aria-hidden="true"><use href="#arrowUpRight" /></svg></a>
+        </div>
+      </section>
+
+      <section class="section exampleSection">
+        <div class="container">
+          <h2 class="displayTitle exampleTitle">Section&nbsp;title</h2>
+          <p class="subtitleText exampleLead">Intro paragraph.</p>
+        </div>
+      </section>
+    </main>
+
+    <div data-include="/components/layout/footer/footer.html"></div>
+
+    <script src="/assets/js/includes.js"></script>
+    <script src="./page-name.js"></script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+<!-- stat — KPI tile: label, value, change against the last period and an optional sparkline.
+     Usage: <article class="stat"> … The sparkline is a static SVG path; generate it from data or drop it. -->
+
+<div class="statGrid">
+  <!-- Up, with sparkline -->
+  <article class="stat">
+    <div class="statHead">
+      <p class="statLabel">Monthly revenue</p>
+      <span class="statIcon"><svg class="aIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span>
+    </div>
+    <p class="statValue">$48,210</p>
+    <div class="statFoot">
+      <span class="statDelta statDeltaUp"><svg class="aIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg> 12.4%</span>
+      <span class="statCompare">vs last month</span>
+    </div>
+    <svg class="statSpark" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true">
+      <path class="statSparkArea" d="M0 26 L15 24 L30 25 L45 19 L60 21 L75 14 L90 15 L105 8 L120 6 L120 32 L0 32 Z"/>
+      <path class="statSparkLine" d="M0 26 L15 24 L30 25 L45 19 L60 21 L75 14 L90 15 L105 8 L120 6"/>
+    </svg>
+  </article>
+
+  <!-- Down -->
+  <article class="stat">
+    <div class="statHead">
+      <p class="statLabel">Bounce rate</p>
+      <span class="statIcon"><svg class="aIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg></span>
+    </div>
+    <p class="statValue">38.2%</p>
+    <div class="statFoot">
+      <span class="statDelta statDeltaDown"><svg class="aIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 17h6v-6"/><path d="m22 17-8.5-8.5-5 5L2 7"/></svg> 3.1%</span>
+      <span class="statCompare">vs last month</span>
+    </div>
+  </article>
+
+  <!-- Neutral, with progress to goal -->
+  <article class="stat">
+    <div class="statHead">
+      <p class="statLabel">New sign-ups</p>
+      <span class="statIcon"><svg class="aIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg></span>
+    </div>
+    <p class="statValue">1,284</p>
+    <div class="progress progressS" role="progressbar" aria-label="Goal progress" aria-valuenow="64" aria-valuemin="0" aria-valuemax="100" style="--value: 64"><span class="progressFill"></span></div>
+    <div class="statFoot"><span class="statCompare">64% of the 2,000 goal</span></div>
+  </article>
+</div>

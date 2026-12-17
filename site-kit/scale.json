@@ -1,0 +1,115 @@
+{
+  "_about": "The site's scale: every heading, text, spacing, button and layout size, in design px at each breakpoint. Edit this file, then run `node tools/scale.mjs` to rewrite core/scale.css. Defaults are the Dionysius v1 values Josh signed off (Dec 2026). A step left out keeps the value from the wider breakpoint above it.",
+
+  "designWidth": 1920,
+  "layout": { "containerClass": "container", "sectionClass": "section" },
+  "designViewportHeight": 950,
+  "breakpoints": [1600, 1440, 1280, 1024, 768, 480, 360],
+
+  "fonts": {
+    "display": { "stack": "\"Fraunces\", Georgia, serif", "settings": "\"SOFT\" 0, \"WONK\" 1" },
+    "text": { "stack": "\"DM Sans\", \"Helvetica Neue\", Arial, sans-serif", "settings": "\"opsz\" 14" }
+  },
+
+  "type": {
+    "display": {
+      "_use": "h1 and h2 section headings. ONE size for every section, the hero included.",
+      "class": "displayTitle", "font": "display", "weight": 400, "tracking": "-0.02em",
+      "steps": { "base": [80, 90], "1600": [68, 76], "1440": [60, 68], "1024": [52, 58], "768": [46, 52], "480": [38, 44], "360": [34, 40] }
+    },
+    "statement": {
+      "_use": "Large statements and the contact line (light sans).",
+      "class": "statementText", "font": "text", "weight": 300, "tracking": "-0.05em",
+      "steps": { "base": [60, 60], "1600": [52, 54], "1024": [40, 44], "768": [36, 40], "480": [30, 34], "360": [28, 32] }
+    },
+    "title": {
+      "_use": "h3: card titles, sub-section titles.",
+      "class": "titleText", "font": "text", "weight": 300, "tracking": "-0.05em",
+      "steps": { "base": [32, 40], "1024": [28, 36], "480": [26, 34] }
+    },
+    "subtitle": {
+      "_use": "Big intro paragraph under a heading.",
+      "class": "subtitleText", "font": "text", "weight": 400, "tracking": "-0.04em",
+      "steps": { "base": [24, 31], "1024": [20, 28], "480": [18, 26] }
+    },
+    "lead": {
+      "_use": "Normal paragraph under a heading.",
+      "class": "leadText", "font": "text", "weight": 400, "tracking": "-0.03em",
+      "steps": { "base": [18, 28], "480": [16, 25] }
+    },
+    "body": {
+      "_use": "Card body, footer, small paragraphs.",
+      "class": "bodyText", "font": "text", "weight": 400, "tracking": "-0.03em",
+      "steps": { "base": [16, 22], "480": [15, 21] }
+    },
+    "quote": {
+      "_use": "Pull quotes.",
+      "class": "quoteText", "font": "display", "weight": 400, "style": "italic", "tracking": "0",
+      "steps": { "base": [22, 32], "480": [20, 28] }
+    },
+    "label": {
+      "_use": "Figure labels, eyebrows, captions.",
+      "class": "labelText", "font": "text", "weight": 500, "tracking": "-0.02em",
+      "steps": { "base": [12, 15] }
+    }
+  },
+
+  "space": {
+    "_about": "Vertical rhythm and gaps. Page CSS may only use these values for margin, padding and gap, plus 0, px hairlines and small component internals under 12px on a 2px grid (icon gaps, underline offsets). tools/audit.mjs checks it.",
+    "container": { "_use": "Content width at the design width (1550 = 1920 minus 185 each side).", "base": 1550 },
+    "gutter": { "_use": "Side margin once the window is narrower than container + 2 gutters.", "1600": 64, "1024": 32, "480": 20, "360": 16 },
+    "section": { "_use": "Top and bottom padding of every section.", "base": 120, "1600": 104, "1024": 80, "768": 72, "480": 56, "360": 48 },
+    "sectionCompact": { "_use": "Bands: footer, CTA strip, logo rows.", "base": 80, "1024": 64, "480": 48 },
+    "stack": {
+      "_use": "Gaps between elements inside a section, smallest to largest.",
+      "3xs": { "base": 8 },
+      "2xs": { "base": 16 },
+      "xs":  { "base": 24 },
+      "s":   { "base": 32, "480": 24 },
+      "m":   { "base": 40, "480": 32 },
+      "l":   { "base": 48, "1024": 40, "480": 32 },
+      "xl":  { "base": 64, "1024": 56, "480": 40 },
+      "2xl": { "base": 80, "1024": 64, "480": 48 },
+      "3xl": { "base": 96, "1024": 72, "480": 56 }
+    }
+  },
+
+  "header": {
+    "_use": "Sticky header height. Its side padding is the gutter, so the logo lines up with the content edge.",
+    "height": { "base": 88, "1024": 80, "480": 72 }
+  },
+
+  "buttons": {
+    "_about": "Two pill sizes and one text link. Arrows never move. Buttons shrink on tablet and phone.",
+    "pill": {
+      "class": "pillBtn", "radius": 100,
+      "steps": { "base": { "height": 42, "minWidth": 168, "padX": 24, "font": 16, "arrow": 9, "gap": 6 } }
+    },
+    "pillLarge": {
+      "class": "pillBtnLarge", "radius": 100,
+      "steps": {
+        "base": { "height": 55, "minWidth": 250, "padX": 32, "font": 20, "arrow": 12, "gap": 8 },
+        "1024": { "height": 48, "minWidth": 216, "padX": 28, "font": 18, "arrow": 11, "gap": 8 },
+        "480":  { "height": 44, "minWidth": 192, "padX": 24, "font": 16, "arrow": 9, "gap": 6 }
+      }
+    },
+    "textLink": {
+      "class": "textLink",
+      "steps": { "base": { "font": 18, "line": 22, "arrow": 11, "gap": 8, "underlineGap": 5 }, "480": { "font": 16, "line": 20, "arrow": 10, "gap": 8, "underlineGap": 4 } }
+    }
+  },
+
+  "colors": {
+    "_about": "Only the colours the shared classes use. Page colours live in SITE.md and the page CSS.",
+    "text": "#ffffff",
+    "muted": "rgba(255, 255, 255, 0.5)",
+    "accent": "#b6c800",
+    "onAccent": "#151414",
+    "hover": "#ffffff"
+  },
+
+  "allow": {
+    "_about": "Off-scale values that are on purpose, with the reason. audit.mjs skips these selectors. Keep it short.",
+    ".exampleSelector": "why this value is off the scale on purpose"
+  }
+}

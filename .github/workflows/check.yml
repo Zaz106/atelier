@@ -1,0 +1,38 @@
+name: Check and publish viewer
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node cli/atelier.mjs index
+      - run: node cli/atelier.mjs audit
+      - run: git diff --exit-code index/ || (echo "Run 'node cli/atelier.mjs index' and commit index/" && exit 1)
+  pages:
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    needs: check
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: printf '<meta http-equiv="refresh" content="0; url=viewer/">' > index.html
+      - uses: actions/configure-pages@v5
+        continue-on-error: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
